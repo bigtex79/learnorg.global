@@ -287,6 +287,7 @@ def item_page(p, d):
 <dc:creator>{cdata('ilo')}</dc:creator>
 <content:encoded>{cdata(d['content'])}</content:encoded>
 <excerpt:encoded>{cdata('')}</excerpt:encoded>
+<guid isPermaLink="false">https://learnorg.global/?page_id={ids[p]}</guid>
 <wp:post_id>{ids[p]}</wp:post_id>
 <wp:post_date>2026-12-13 12:00:00</wp:post_date>
 <wp:post_date_gmt>2026-12-13 11:00:00</wp:post_date_gmt>
@@ -312,6 +313,7 @@ def item_att(i, a):
 <dc:creator>{cdata('ilo')}</dc:creator>
 <content:encoded>{cdata('')}</content:encoded>
 <excerpt:encoded>{cdata('')}</excerpt:encoded>
+<guid isPermaLink="false">{escape(url)}</guid>
 <wp:post_id>{i}</wp:post_id>
 <wp:post_date>2026-12-13 12:00:00</wp:post_date>
 <wp:post_date_gmt>2026-12-13 11:00:00</wp:post_date_gmt>

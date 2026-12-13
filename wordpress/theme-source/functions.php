@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ILO_VERSION', '1.0.0' );
+define( 'ILO_VERSION', '1.0.1' );
 
 /* ---------- Setup ---------- */
 add_action( 'after_setup_theme', function () {
@@ -198,5 +198,47 @@ add_action( 'after_switch_theme', function () {
 	if ( '' === get_option( 'permalink_structure' ) ) {
 		update_option( 'permalink_structure', '/%postname%/' );
 		flush_rewrite_rules( false );
+	}
+} );
+
+/* ---------- One-time repair of picture addresses from the first import ----------
+ * Import files before theme 1.0.1 had no <guid> on attachments, and the importer then
+ * glued an upload address into every picture link, e.g.
+ *   https://site/wp-content/uploads/2026/12/senge.jpgwp-content/uploads/2026/12/book-obeya.jpg
+ * This turns those back into https://site/wp-content/uploads/2026/12/book-obeya.jpg.
+ */
+function ilo_repair_picture_addresses() {
+	global $wpdb;
+	$pattern = '#/wp-content/uploads/[0-9]{4}/[0-9]{2}/[^"\'\s/<>]+?\.(?:jpe?g|png|gif|webp|avif|svg|pdf|docx?|pptx?|xlsx?)(?=wp-content/)#i';
+	$ids     = $wpdb->get_col( "SELECT ID FROM {$wpdb->posts} WHERE post_content REGEXP '\\.(jpe?g|png|gif|webp|avif|svg|pdf|docx?|pptx?|xlsx?)wp-content/'" );
+	$fixed   = 0;
+	foreach ( $ids as $id ) {
+		$content = get_post_field( 'post_content', $id, 'raw' );
+		$new     = preg_replace( $pattern, '/', $content );
+		if ( $new && $new !== $content ) {
+			$wpdb->update( $wpdb->posts, array( 'post_content' => $new ), array( 'ID' => $id ) );
+			clean_post_cache( $id );
+			$fixed++;
+		}
+	}
+	return $fixed;
+}
+
+add_action( 'admin_init', function () {
+	if ( get_option( 'ilo_picture_repair_101' ) ) {
+		return;
+	}
+	$fixed = ilo_repair_picture_addresses();
+	update_option( 'ilo_picture_repair_101', $fixed ? $fixed : 'none' );
+	if ( $fixed ) {
+		set_transient( 'ilo_picture_repair_notice', $fixed, 300 );
+	}
+} );
+
+add_action( 'admin_notices', function () {
+	$fixed = get_transient( 'ilo_picture_repair_notice' );
+	if ( $fixed ) {
+		delete_transient( 'ilo_picture_repair_notice' );
+		echo '<div class="notice notice-success is-dismissible"><p>' . esc_html( sprintf( 'ILO theme: picture addresses repaired on %d pages.', (int) $fixed ) ) . '</p></div>';
 	}
 } );
