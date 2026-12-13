@@ -1,0 +1,39 @@
+{
+ "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+ "landingPage": "/",
+ "preferredVersions": {
+  "php": "8.3",
+  "wp": "latest"
+ },
+ "login": true,
+ "steps": [
+  {
+   "step": "setSiteOptions",
+   "options": {
+    "permalink_structure": "/%postname%/",
+    "blogname": "Institute for Learning Organisations"
+   }
+  },
+  {
+   "step": "installTheme",
+   "themeData": {
+    "resource": "url",
+    "url": "https://bigtex79.github.io/learnorg.global/wordpress/ilo-theme.zip"
+   },
+   "options": {
+    "activate": true
+   }
+  },
+  {
+   "step": "importWxr",
+   "file": {
+    "resource": "url",
+    "url": "https://bigtex79.github.io/learnorg.global/wordpress/ilo-1-pages-and-pictures.xml"
+   }
+  },
+  {
+   "step": "runPHP",
+   "code": "<?php require '/wordpress/wp-load.php'; $h=get_page_by_path('home'); update_option('show_on_front','page'); update_option('page_on_front',$h->ID); flush_rewrite_rules();"
+  }
+ ]
+}
