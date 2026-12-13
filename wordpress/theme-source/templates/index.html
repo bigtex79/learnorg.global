@@ -1,0 +1,47 @@
+<!-- wp:template-part {"slug":"header","tagName":"div","className":"ilo-part"} /-->
+
+<!-- wp:group {"tagName":"main","className":"ilo-main","layout":{"type":"default"}} -->
+<main class="wp-block-group ilo-main"><!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
+<section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container"><!-- wp:query-title {"type":"archive","level":1} /-->
+
+<!-- wp:heading {"level":1,"className":"ilo-blog-title"} -->
+<h1 class="wp-block-heading ilo-blog-title">News</h1>
+<!-- /wp:heading --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","className":"section","layout":{"type":"default"}} -->
+<section class="wp-block-group section"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container"><!-- wp:query {"queryId":1,"query":{"perPage":9,"postType":"post","inherit":true}} -->
+<div class="wp-block-query"><!-- wp:post-template {"className":"grid cols-3","layout":{"type":"default"}} -->
+<!-- wp:group {"className":"card","layout":{"type":"default"}} -->
+<div class="wp-block-group card"><!-- wp:post-featured-image {"isLink":true,"className":"card-img"} /-->
+
+<!-- wp:group {"className":"card-body","layout":{"type":"default"}} -->
+<div class="wp-block-group card-body"><!-- wp:post-date {"className":"tag"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true} /-->
+
+<!-- wp:post-excerpt {"moreText":"Read more","className":"ilo-excerpt"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination -->
+<!-- wp:query-pagination-previous /-->
+<!-- wp:query-pagination-numbers /-->
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Nothing here yet.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div","className":"ilo-part"} /-->

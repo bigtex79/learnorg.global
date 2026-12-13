@@ -1,0 +1,59 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": false,
+    "useRootPaddingAwareAlignments": false,
+    "layout": { "contentSize": "780px", "wideSize": "1200px" },
+    "spacing": { "blockGap": null },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "teal", "name": "Teal", "color": "#078586" },
+        { "slug": "teal-dark", "name": "Teal dark", "color": "#066c6d" },
+        { "slug": "teal-soft", "name": "Teal soft", "color": "#e5f2f2" },
+        { "slug": "ink", "name": "Ink", "color": "#282f3b" },
+        { "slug": "ink-deep", "name": "Ink deep", "color": "#1f2530" },
+        { "slug": "muted", "name": "Body text", "color": "#4a4e56" },
+        { "slug": "bg-alt", "name": "Pale teal background", "color": "#eef6f6" },
+        { "slug": "accent", "name": "Amber", "color": "#f0a23b" },
+        { "slug": "white", "name": "White", "color": "#ffffff" }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "slug": "league-spartan", "name": "League Spartan", "fontFamily": "\"League Spartan\", system-ui, sans-serif",
+          "fontFace": [
+            { "fontFamily": "League Spartan", "fontWeight": "500", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/league-spartan-latin-500-normal.woff2"] },
+            { "fontFamily": "League Spartan", "fontWeight": "600", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/league-spartan-latin-600-normal.woff2"] },
+            { "fontFamily": "League Spartan", "fontWeight": "700", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/league-spartan-latin-700-normal.woff2"] }
+          ]
+        },
+        {
+          "slug": "inter", "name": "Inter", "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            { "fontFamily": "Inter", "fontWeight": "400", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/inter-latin-400-normal.woff2"] },
+            { "fontFamily": "Inter", "fontWeight": "500", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/inter-latin-500-normal.woff2"] },
+            { "fontFamily": "Inter", "fontWeight": "600", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/inter-latin-600-normal.woff2"] }
+          ]
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "background": "#ffffff", "text": "#4a4e56" },
+    "typography": { "fontFamily": "var(--wp--preset--font-family--inter)" }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Header (English)", "area": "header" },
+    { "name": "header-no", "title": "Header (Norwegian)", "area": "header" },
+    { "name": "footer", "title": "Footer (English)", "area": "footer" },
+    { "name": "footer-no", "title": "Footer (Norwegian)", "area": "footer" }
+  ],
+  "customTemplates": [
+    { "name": "page-no", "title": "Norwegian page", "postTypes": ["page"] }
+  ]
+}
