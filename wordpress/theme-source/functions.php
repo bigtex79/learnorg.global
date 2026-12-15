@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ILO_VERSION', '1.0.1' );
+define( 'ILO_VERSION', '1.0.2' );
 
 /* ---------- Setup ---------- */
 add_action( 'after_setup_theme', function () {
@@ -104,7 +104,7 @@ add_shortcode( 'ilo_brand', function ( $atts ) {
 	$no = 'no' === shortcode_atts( array( 'lang' => 'en' ), $atts )['lang'];
 	return '<a class="brand" href="' . esc_url( home_url( $no ? '/no/' : '/' ) ) . '">'
 		. '<img class="brand-mark-img" src="' . esc_url( get_theme_file_uri( 'assets/img/ilo-mark.png' ) ) . '" alt="ILO" width="136" height="44">'
-		. '<span class="brand-name">Institute for Learning<br>Organisations</span></a>';
+		. '<span class="brand-name">Institute for Learning<br>Organizations</span></a>';
 } );
 
 add_shortcode( 'ilo_lang_switch', function ( $atts ) {
@@ -240,5 +240,90 @@ add_action( 'admin_notices', function () {
 	if ( $fixed ) {
 		delete_transient( 'ilo_picture_repair_notice' );
 		echo '<div class="notice notice-success is-dismissible"><p>' . esc_html( sprintf( 'ILO theme: picture addresses repaired on %d pages.', (int) $fixed ) ) . '</p></div>';
+	}
+} );
+
+/* ---------- One-time switch to American spelling (theme 1.0.2) ----------
+ * organisation -> organization (also organise, organised, organising...), keeping capitals.
+ * Changes visible text and alt/title/aria-label only; links, file names and block settings stay as they are.
+ * Covers pages, posts, and any header/footer/navigation saved from the Site Editor.
+ */
+function ilo_us_text( $text ) {
+	return preg_replace_callback(
+		'/\b(organi)(s)(ations?|ational(?:ly)?|e[sdr]?|ers|ing)\b/i',
+		function ( $m ) {
+			return $m[1] . ( 'S' === $m[2] ? 'Z' : 'z' ) . $m[3];
+		},
+		(string) $text
+	);
+}
+
+function ilo_us_html( $html ) {
+	$parts = preg_split( '/(<!--.*?-->|<[^>]+>)/s', (string) $html, -1, PREG_SPLIT_DELIM_CAPTURE );
+	foreach ( $parts as $i => $part ) {
+		if ( 0 === strpos( $part, '<!--' ) ) {
+			continue;
+		}
+		if ( 0 === strpos( $part, '<' ) ) {
+			$parts[ $i ] = preg_replace_callback(
+				'/\b(alt|title|aria-label)="([^"]*)"/i',
+				function ( $m ) {
+					return $m[1] . '="' . ilo_us_text( $m[2] ) . '"';
+				},
+				$part
+			);
+		} else {
+			$parts[ $i ] = ilo_us_text( $part );
+		}
+	}
+	return implode( '', $parts );
+}
+
+function ilo_switch_to_us_spelling() {
+	global $wpdb;
+	$rows  = $wpdb->get_results( "SELECT ID, post_title, post_content, post_excerpt FROM {$wpdb->posts} WHERE post_type <> 'revision' AND ( post_title LIKE '%organis%' OR post_content LIKE '%organis%' OR post_excerpt LIKE '%organis%' )" );
+	$fixed = 0;
+	foreach ( $rows as $r ) {
+		$new = array(
+			'post_title'   => ilo_us_text( $r->post_title ),
+			'post_content' => ilo_us_html( $r->post_content ),
+			'post_excerpt' => ilo_us_text( $r->post_excerpt ),
+		);
+		if ( $new['post_title'] !== $r->post_title || $new['post_content'] !== $r->post_content || $new['post_excerpt'] !== $r->post_excerpt ) {
+			$wpdb->update( $wpdb->posts, $new, array( 'ID' => $r->ID ) );
+			clean_post_cache( $r->ID );
+			$fixed++;
+		}
+	}
+	foreach ( array( '_ilo_description', '_wp_attachment_image_alt' ) as $key ) {
+		$metas = $wpdb->get_results( $wpdb->prepare( "SELECT meta_id, post_id, meta_value FROM {$wpdb->postmeta} WHERE meta_key = %s AND meta_value LIKE %s", $key, '%organis%' ) );
+		foreach ( $metas as $m ) {
+			$wpdb->update( $wpdb->postmeta, array( 'meta_value' => ilo_us_text( $m->meta_value ) ), array( 'meta_id' => $m->meta_id ) );
+			clean_post_cache( $m->post_id );
+		}
+	}
+	foreach ( array( 'blogname', 'blogdescription' ) as $opt ) {
+		$v = get_option( $opt );
+		if ( is_string( $v ) && ilo_us_text( $v ) !== $v ) {
+			update_option( $opt, ilo_us_text( $v ) );
+		}
+	}
+	return $fixed;
+}
+
+add_action( 'admin_init', function () {
+	if ( get_option( 'ilo_us_spelling_102' ) ) {
+		return;
+	}
+	$fixed = ilo_switch_to_us_spelling();
+	update_option( 'ilo_us_spelling_102', $fixed ? $fixed : 'none' );
+	set_transient( 'ilo_us_spelling_notice', $fixed, 300 );
+} );
+
+add_action( 'admin_notices', function () {
+	$fixed = get_transient( 'ilo_us_spelling_notice' );
+	if ( false !== $fixed ) {
+		delete_transient( 'ilo_us_spelling_notice' );
+		echo '<div class="notice notice-success is-dismissible"><p>' . esc_html( sprintf( 'ILO theme: "Organisations" changed to "Organizations" on %d pages.', (int) $fixed ) ) . '</p></div>';
 	}
 } );

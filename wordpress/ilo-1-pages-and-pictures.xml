@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
 <channel>
-<title>Institute for Learning Organisations</title>
+<title>Institute for Learning Organizations</title>
 <link>https://learnorg.global</link>
 <description>Better learning shapes the future</description>
 <language>en-GB</language>
@@ -1155,9 +1155,9 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"hero hero-home bg-obeya-wall","layout":{"type":"default"}} -->
 <section class="wp-block-group hero hero-home bg-obeya-wall"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:paragraph {"className":"eyebrow"} -->
-<p class="eyebrow">INSTITUTE FOR LEARNING ORGANISATIONS · NORWAY</p>
+<p class="eyebrow">INSTITUTE FOR LEARNING ORGANIZATIONS · NORWAY</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading">We help organisations learn faster and improve every day</h1>
+<h1 class="wp-block-heading">We help organizations learn faster and improve every day</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Sensei mentoring, hands-on training and e-learning in Lean and systems thinking, for leaders and teams in businesses and municipalities.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
@@ -1184,7 +1184,7 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Change is faster than ever. Learning has to be faster still.</h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"lead"} -->
-<p class="lead">In a complex, fast-moving world, the organisations that thrive are the ones that learn together. We help leaders build real learning organisations: places where people see the whole system, learn by doing and lead through dialogue.</p>
+<p class="lead">In a complex, fast-moving world, the organizations that thrive are the ones that learn together. We help leaders build real learning organizations: places where people see the whole system, learn by doing and lead through dialogue.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"purpose-ways","layout":{"type":"default"}} -->
 <div class="wp-block-group purpose-ways"><!-- wp:html -->
 <a href="/obeya/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="15" rx="1.5"/><path d="M3 9h18M9 9v10M15 9v10"/></svg><b>See the whole system</b><span>Obeya brings leaders into one room around one shared picture.</span><i>Obeya →</i></a>
@@ -1210,7 +1210,7 @@
 <div class="wp-block-group"><!-- wp:html -->
 <strong>30+</strong>
 <!-- /wp:html --><!-- wp:html -->
-<span>years in continuous improvement and learning organisations</span>
+<span>years in continuous improvement and learning organizations</span>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:html -->
@@ -1228,7 +1228,7 @@
 <div class="wp-block-group"><!-- wp:html -->
 <strong>11</strong>
 <!-- /wp:html --><!-- wp:html -->
-<span>major Norwegian organisations as clients</span>
+<span>major Norwegian organizations as clients</span>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -1242,7 +1242,7 @@
 <div class="wp-block-group section-head center"><!-- wp:paragraph {"className":"eyebrow"} -->
 <p class="eyebrow">How we help</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
-<h2 class="wp-block-heading">We challenge your thinking and transform your organisation</h2>
+<h2 class="wp-block-heading">We challenge your thinking and transform your organization</h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"lead"} -->
 <p class="lead">Five ways to work with us, from one conversation to a full transformation.</p>
 <!-- /wp:paragraph --></div>
@@ -1314,7 +1314,7 @@
 <div class="wp-block-group card-body"><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading"><a href="/events/#online">E-learning and webinars</a></h3>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>E-books, e-courses and webinars that are affordable, available 24/7 and can be tailored to your organisation.</p>
+<p>E-books, e-courses and webinars that are affordable, available 24/7 and can be tailored to your organization.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <a class="more" href="/events/#online">Learn more</a>
 <!-- /wp:html --></div>
@@ -1418,7 +1418,7 @@
 <!-- /wp:html --><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Bjarne Berg Wig</h3>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>More than 30 years in quality management and Lean, including as Quality and Innovation Manager at Hydro Agri Europe (now Yara). He has written 7 professional books and is a founder of LOS Norge, the Society for Learning Organisations in Norway.</p>
+<p>More than 30 years in quality management and Lean, including as Quality and Innovation Manager at Hydro Agri Europe (now Yara). He has written 7 professional books and is a founder of LOS Norge, the Society for Learning Organizations in Norway.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <a class="more-link" href="/about/#bjarne-berg-wig">Read full bio →</a>
 <!-- /wp:html --></div>
@@ -1432,7 +1432,7 @@
 <!-- /wp:html --><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Samer Hamadeh</h3>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Specialist in learning culture transformation. Samer works alongside Bjarne on ILO's mentorship, training and seminars, helping organisations build a culture where everyone learns and improves.</p>
+<p>Specialist in learning culture transformation. Samer works alongside Bjarne on ILO's mentorship, training and seminars, helping organizations build a culture where everyone learns and improves.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <a class="more-link" href="/about/#samer-hamadeh">Read full bio →</a>
 <!-- /wp:html --></div>
@@ -1452,11 +1452,11 @@
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"grid cols-3","layout":{"type":"default"}} -->
 <div class="wp-block-group grid cols-3"><!-- wp:html -->
-<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organisation</span></span></figcaption></figure>
+<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organization</span></span></figcaption></figure>
 <!-- /wp:html --><!-- wp:html -->
-<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organisation</span></span></figcaption></figure>
+<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organization</span></span></figcaption></figure>
 <!-- /wp:html --><!-- wp:html -->
-<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organisation</span></span></figcaption></figure>
+<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organization</span></span></figcaption></figure>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -1465,7 +1465,7 @@
 <!-- wp:group {"tagName":"section","className":"section trust","layout":{"type":"default"}} -->
 <section class="wp-block-group section trust"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:paragraph {"className":"trust-label"} -->
-<p class="trust-label">Trusted by leading Norwegian organisations</p>
+<p class="trust-label">Trusted by leading Norwegian organizations</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"logo-wall","layout":{"type":"default"}} -->
 <div class="wp-block-group logo-wall"><!-- wp:html -->
 <figure class="logo-tile has-logo logo-udi"><img src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/clients/udi.png" alt="UDI – Norwegian Directorate of Immigration" loading="lazy"><figcaption>Immigration</figcaption></figure>
@@ -1501,7 +1501,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -1529,19 +1529,19 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[The Institute for Learning Organisations helps leaders and organisations become learning organisations through sensei mentorship, e-learning, training and Obeya.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[The Institute for Learning Organizations helps leaders and organizations become learning organizations through sensei mentorship, e-learning, training and Obeya.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title>About the Institute for Learning Organisations</title>
+<title>About the Institute for Learning Organizations</title>
 <dc:creator><![CDATA[ilo]]></dc:creator>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-obeya-wall","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-obeya-wall"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:paragraph {"className":"eyebrow hero-eb"} -->
 <p class="eyebrow hero-eb">Who we are</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading">About the Institute for Learning Organisations</h1>
+<h1 class="wp-block-heading">About the Institute for Learning Organizations</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>The people behind the Institute for Learning Organisations.</p>
+<p>The people behind the Institute for Learning Organizations.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn light" href="/contact/">Book a free consultation</a>
@@ -1558,7 +1558,7 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Making systems thinking affordable and accessible</h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"lead"} -->
-<p class="lead">The Institute for Learning Organisations (ILO) was created to make the knowledge of systems thinking affordable and accessible. It evolved from the Total Quality Management Center Norway.</p>
+<p class="lead">The Institute for Learning Organizations (ILO) was created to make the knowledge of systems thinking affordable and accessible. It evolved from the Total Quality Management Center Norway.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"about-facts","layout":{"type":"default"}} -->
 <div class="wp-block-group about-facts"><!-- wp:group {"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:html -->
@@ -1576,7 +1576,7 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"about-side","layout":{"type":"default"}} -->
 <div class="wp-block-group about-side"><!-- wp:paragraph -->
-<p>Their focus is to help employees and leaders become systems thinkers, and to practically apply this thinking within their organisations, through a combination of:</p>
+<p>Their focus is to help employees and leaders become systems thinkers, and to practically apply this thinking within their organizations, through a combination of:</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"about-ways","layout":{"type":"default"}} -->
 <div class="wp-block-group about-ways"><!-- wp:html -->
 <a href="/sensei-mentorship/"><span class="about-way-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-4-3h-3"/></svg></span><span><b>Mentorship</b><small>Sensei mentoring through dialogue</small></span><i aria-hidden="true">→</i></a>
@@ -1614,9 +1614,9 @@
 <div class="wp-block-group bio-body"><!-- wp:paragraph -->
 <p>Author and sensei Bjarne Berg Wig has more than 30 years of experience in quality management and Lean. He was Quality and Innovation Manager at Hydro Agri Europe (now Yara).</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>For the last 20 years, Bjarne has helped many Norwegian and international private and public companies transform into learning organisations. He has developed academic programs with Bergen University College in Quality Management and Lean leadership. Several hundred leaders have gone through his practical training, with high impact on many companies and municipalities in Norway.</p>
+<p>For the last 20 years, Bjarne has helped many Norwegian and international private and public companies transform into learning organizations. He has developed academic programs with Bergen University College in Quality Management and Lean leadership. Several hundred leaders have gone through his practical training, with high impact on many companies and municipalities in Norway.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>He has written 7 professional books, which are used both in industry and in academic programs. Bjarne is a founder of LOS Norge, the Society for Learning Organisations in Norway, and is regarded as one of the "gurus" of learning organisations in Europe.</p>
+<p>He has written 7 professional books, which are used both in industry and in academic programs. Bjarne is a founder of LOS Norge, the Society for Learning Organizations in Norway, and is regarded as one of the "gurus" of learning organizations in Europe.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
@@ -1644,7 +1644,7 @@
 <div class="wp-block-group bio-body"><!-- wp:paragraph -->
 <p>Samer Hamadeh is a specialist in learning culture transformation: the shift from seeing work as execution to seeing work as continuous learning and improvement.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>Samer works alongside Bjarne on ILO's mentorship, training and seminars, helping organisations build a culture where everyone learns and improves every day. He has spoken on learning culture transformation at the Manufacturing and Supply Chain Conference in Dublin, and co-hosts ILO's webinars on how to frame the transformation to a learning culture.</p>
+<p>Samer works alongside Bjarne on ILO's mentorship, training and seminars, helping organizations build a culture where everyone learns and improves every day. He has spoken on learning culture transformation at the Manufacturing and Supply Chain Conference in Dublin, and co-hosts ILO's webinars on how to frame the transformation to a learning culture.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
@@ -1664,7 +1664,7 @@
 <div class="wp-block-group section-head center"><!-- wp:paragraph {"className":"eyebrow"} -->
 <p class="eyebrow">Clients</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
-<h2 class="wp-block-heading">Organisations we have worked with</h2>
+<h2 class="wp-block-heading">Organizations we have worked with</h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"logo-wall","layout":{"type":"default"}} -->
 <div class="wp-block-group logo-wall"><!-- wp:html -->
@@ -1704,11 +1704,11 @@
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"grid cols-3","layout":{"type":"default"}} -->
 <div class="wp-block-group grid cols-3"><!-- wp:html -->
-<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organisation</span></span></figcaption></figure>
+<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organization</span></span></figcaption></figure>
 <!-- /wp:html --><!-- wp:html -->
-<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organisation</span></span></figcaption></figure>
+<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organization</span></span></figcaption></figure>
 <!-- /wp:html --><!-- wp:html -->
-<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organisation</span></span></figcaption></figure>
+<figure class="testimonial"><svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V21C0 9 6 2 18 0l2 5C13 7 10 11 10 17h9v19H0zm28 0V21c0-12 6-19 18-21l2 5c-7 2-10 6-10 12h9v19H28z"/></svg><blockquote>Client quote to come: two or three sentences about what changed after working with ILO.</blockquote> <figcaption><span class="t-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></span><span class="t-who"><b>Client name</b><span>Role, organization</span></span></figcaption></figure>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -1721,7 +1721,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -1749,7 +1749,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Meet the Institute for Learning Organisations: Bjarne Berg Wig and Samer Hamadeh.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Meet the Institute for Learning Organizations: Bjarne Berg Wig and Samer Hamadeh.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Book resources</title>
@@ -1790,7 +1790,7 @@
 <section class="wp-block-group section"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:group {"className":"section-head","layout":{"type":"default"}} -->
 <div class="wp-block-group section-head"><!-- wp:paragraph {"className":"lead"} -->
-<p class="lead">Schedule a complimentary consultation with Institute for Learning Organisations, or ask us about mentorship, e-learning, training and books.</p>
+<p class="lead">Schedule a complimentary consultation with Institute for Learning Organizations, or ask us about mentorship, e-learning, training and books.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"contact-grid","layout":{"type":"default"}} -->
 <div class="wp-block-group contact-grid"><!-- wp:group {"className":"contact-item","layout":{"type":"default"}} -->
@@ -1831,7 +1831,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Contact the Institute for Learning Organisations.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Contact the Institute for Learning Organizations.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Courses &amp; Events</title>
@@ -1869,7 +1869,7 @@
 <!-- /wp:html --><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Obeya Day Seminar</h3>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Obeya – faster learning together. A day on the visual room for collaboration across an organisation, with experience shared between organisations.</p>
+<p>Obeya – faster learning together. A day on the visual room for collaboration across an organization, with experience shared between organizations.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn" href="/contact/">Ask about the next date</a>
@@ -1916,7 +1916,7 @@
 <!-- /wp:html --><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">From beginner to advanced</h3>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>We offer e-courses from beginners to advanced systems thinkers. After completing the e-book and e-course, you will be equipped to implement concrete actions to achieve faster learning and improved interaction throughout your organisation. Contact Bjarne Berg Wig to hear more about the course.</p>
+<p>We offer e-courses from beginners to advanced systems thinkers. After completing the e-book and e-course, you will be equipped to implement concrete actions to achieve faster learning and improved interaction throughout your organization. Contact Bjarne Berg Wig to hear more about the course.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <a class="more" href="https://educate.potential.com/course/laerende-hverdag/" target="_blank" rel="noopener">Register now</a>
 <!-- /wp:html --></div>
@@ -1975,7 +1975,7 @@
 <!-- /wp:heading --><!-- wp:html -->
 <div class="meta">17 October 2024 · 08:30–18:00 · Western Norway University of Applied Sciences, Inndalsveien 28, Bergen</div>
 <!-- /wp:html --><!-- wp:paragraph -->
-<p>Obeya – faster learning together. Obeya is a visual room for collaboration between the different functions of an organisation, and an architecture for radically better collaboration across boundaries. By visualising (seeing together), reflecting and trying out solutions, we learn faster. At the seminar we learned about Obeya and shared experience between organisations.</p>
+<p>Obeya – faster learning together. Obeya is a visual room for collaboration between the different functions of an organization, and an architecture for radically better collaboration across boundaries. By visualising (seeing together), reflecting and trying out solutions, we learn faster. At the seminar we learned about Obeya and shared experience between organizations.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <img class="event-img" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/obeya-day-seminar.jpg" alt="" loading="lazy">
 <!-- /wp:html --></div>
@@ -1993,7 +1993,7 @@
 <!-- /wp:heading --><!-- wp:html -->
 <div class="meta">9–13 May 2024 · Albergo del Vino, Castelnuovo Calcea, Italy</div>
 <!-- /wp:html --><!-- wp:paragraph -->
-<p>Accelerated Learning in Organisations and Society: the annual R&amp;D programme team meeting of ILO COEX, following up the ALIOS project.</p>
+<p>Accelerated Learning in Organizations and Society: the annual R&amp;D programme team meeting of ILO COEX, following up the ALIOS project.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <img class="event-img" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/events/alios-seminar.png" alt="" loading="lazy">
 <!-- /wp:html --></div>
@@ -2011,7 +2011,7 @@
 <!-- /wp:heading --><!-- wp:html -->
 <div class="meta">December 2023 – June 2024 · Online and in Drammen, Bergen and Haugesund</div>
 <!-- /wp:html --><!-- wp:paragraph -->
-<p>Course programme run by Institute for Learning Organisations and Flowit, in three modules: Lean and systems thinking, learning culture and Obeya, and learning leadership. Sessions were held at Aker Tranby near Drammen, Toyota Jæger Automobil in Bergen and Flowit in Haugesund, with certificates awarded at the Lean conference in Stavanger in September 2024.</p>
+<p>Course programme run by Institute for Learning Organizations and Flowit, in three modules: Lean and systems thinking, learning culture and Obeya, and learning leadership. Sessions were held at Aker Tranby near Drammen, Toyota Jæger Automobil in Bergen and Flowit in Haugesund, with certificates awarded at the Lean conference in Stavanger in September 2024.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"event","layout":{"type":"default"}} -->
@@ -2059,7 +2059,7 @@
 <!-- /wp:heading --><!-- wp:html -->
 <div class="meta">4–8 May 2021 · Via Toetto 5, Castelnuovo Calcea, Italy</div>
 <!-- /wp:html --><!-- wp:paragraph -->
-<p>FlowIT and TPM Lean brukernettverket, together with Institute for Learning Organisations, invited participants on a study trip focused on systems leadership and coaching.</p>
+<p>FlowIT and TPM Lean brukernettverket, together with Institute for Learning Organizations, invited participants on a study trip focused on systems leadership and coaching.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <img class="event-img" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/piemonte.jpg" alt="" loading="lazy">
 <!-- /wp:html --></div>
@@ -2077,7 +2077,7 @@
 <!-- /wp:heading --><!-- wp:html -->
 <div class="meta">23–27 September 2020 · Albergo del Vino, Castelnuovo Calcea, Italy</div>
 <!-- /wp:html --><!-- wp:paragraph -->
-<p>Samarbeidsutvikling Norge and TPM Lean brukernettverket, together with Institute for Learning Organisations, invited participants on a study trip focused on coaching and systems thinking, for everyone who wants to develop in leadership and Lean.</p>
+<p>Samarbeidsutvikling Norge and TPM Lean brukernettverket, together with Institute for Learning Organizations, invited participants on a study trip focused on coaching and systems thinking, for everyone who wants to develop in leadership and Lean.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"event","layout":{"type":"default"}} -->
@@ -2089,7 +2089,7 @@
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">LOS Study 2020 – Learning organisation, learning system</h3>
+<h3 class="wp-block-heading">LOS Study 2020 – Learning organization, learning system</h3>
 <!-- /wp:heading --><!-- wp:html -->
 <div class="meta">4–6 February 2020 (first of three sessions) · Norway</div>
 <!-- /wp:html --><!-- wp:paragraph -->
@@ -2107,7 +2107,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -2135,7 +2135,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Courses, seminars and events from the Institute for Learning Organisations, with past events, seminars and study trips.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Courses, seminars and events from the Institute for Learning Organizations, with past events, seminars and study trips.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Learning Culture Transformation</title>
@@ -2160,11 +2160,11 @@
 <section class="wp-block-group section"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:group {"className":"prose","layout":{"type":"default"}} -->
 <div class="wp-block-group prose"><!-- wp:paragraph {"className":"lead"} -->
-<p class="lead">Learning Culture Transformation (LCT) is the shift from seeing work as execution to seeing work as continuous learning and improvement – seeing the organisation as a complex adaptive system that adapts to change through learning.</p>
+<p class="lead">Learning Culture Transformation (LCT) is the shift from seeing work as execution to seeing work as continuous learning and improvement – seeing the organization as a complex adaptive system that adapts to change through learning.</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Learning culture</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>LCT is a breakaway from Taylor's "scientific management" model of centralized command-and-control organisations: from command and control to challenging and developing learners. LCT is about deep respect for people and building on people's innate capacity to learn. Dr W. Edwards Deming (1900–1993) put it this way in <em>The New Economics</em>:</p>
+<p>LCT is a breakaway from Taylor's "scientific management" model of centralized command-and-control organizations: from command and control to challenging and developing learners. LCT is about deep respect for people and building on people's innate capacity to learn. Dr W. Edwards Deming (1900–1993) put it this way in <em>The New Economics</em>:</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <blockquote>"One is born with a natural inclination to learn. Learning is a source of innovation. One inherits a right to enjoy his work. Good management helps us to nurture these positive innate attributes of people."</blockquote>
 <!-- /wp:html --><!-- wp:heading -->
@@ -2181,9 +2181,9 @@
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>A complex adaptive system (CAS) is able to adapt to change for better interaction with the real world. In an environment of rapid technological, social, geographical and environmental change, the capacity for real learning is crucial for survival. Nature itself is the best teacher of complex adaptive systems.</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
-<h2 class="wp-block-heading">What is a learning organisation?</h2>
+<h2 class="wp-block-heading">What is a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>An organisation that acquires, creates, interprets, transmits, shares and retains knowledge, and consciously adapts its behaviour to reflect new knowledge and insights.</p>
+<p>An organization that acquires, creates, interprets, transmits, shares and retains knowledge, and consciously adapts its behaviour to reflect new knowledge and insights.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -2196,7 +2196,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -2224,7 +2224,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Learning Culture Transformation: seeing work as continuous learning and the organisation as a complex adaptive system. With a video library.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Learning Culture Transformation: seeing work as continuous learning and the organization as a complex adaptive system. With a video library.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Hjem</title>
@@ -2232,7 +2232,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"hero hero-home bg-obeya-wall","layout":{"type":"default"}} -->
 <section class="wp-block-group hero hero-home bg-obeya-wall"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:paragraph {"className":"eyebrow"} -->
-<p class="eyebrow">INSTITUTE FOR LEARNING ORGANISATIONS · NORGE</p>
+<p class="eyebrow">INSTITUTE FOR LEARNING ORGANIZATIONS · NORGE</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Vi hjelper virksomheter å lære raskere og bli bedre hver dag</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -2606,7 +2606,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Institute for Learning Organisations hjelper ledere og virksomheter å bli lærende organisasjoner gjennom sensei-mentorskap, e-læring, opplæring og Obeya.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Institute for Learning Organizations hjelper ledere og virksomheter å bli lærende organisasjoner gjennom sensei-mentorskap, e-læring, opplæring og Obeya.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Obeya</title>
@@ -2631,11 +2631,11 @@
 <section id="obeya-intro" class="wp-block-group section about-intro"><!-- wp:group {"className":"container about-grid","layout":{"type":"default"}} -->
 <div class="wp-block-group container about-grid"><!-- wp:group {"className":"about-head","layout":{"type":"default"}} -->
 <div class="wp-block-group about-head"><!-- wp:paragraph {"className":"eyebrow"} -->
-<p class="eyebrow">Obeya for your organisation</p>
+<p class="eyebrow">Obeya for your organization</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">See together, think together, try together</h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"lead"} -->
-<p class="lead">Obeya is a visual room for collaboration between the different functions of an organisation, and an architecture for radically better collaboration across boundaries.</p>
+<p class="lead">Obeya is a visual room for collaboration between the different functions of an organization, and an architecture for radically better collaboration across boundaries.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
 <p>By visualising (seeing together), reflecting and trying out solutions, we learn faster and waste less time on papers sent back and forth. Obeya is also the room for developing a better understanding of systems: better systems thinking.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"about-facts","layout":{"type":"default"}} -->
@@ -2662,7 +2662,7 @@
 <!-- /wp:html --><!-- wp:html -->
 <a href="/training/"><span class="about-way-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/></svg></span><span><b>Training</b><small>On-site, off-site and Gemba trips</small></span><i aria-hidden="true">→</i></a>
 <!-- /wp:html --><!-- wp:html -->
-<a href="/events/obeya-day-seminar/"><span class="about-way-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b>Day seminars</b><small>Organisations share their Obeya experience</small></span><i aria-hidden="true">→</i></a>
+<a href="/events/obeya-day-seminar/"><span class="about-way-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b>Day seminars</b><small>Organizations share their Obeya experience</small></span><i aria-hidden="true">→</i></a>
 <!-- /wp:html --><!-- wp:html -->
 <a href="/book-resources/systems-thinking-with-obeya/"><span class="about-way-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h6"/></svg></span><span><b>The book</b><small>Systems Thinking with Obeya, with free resources</small></span><i aria-hidden="true">→</i></a>
 <!-- /wp:html --></div>
@@ -2716,7 +2716,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -2744,7 +2744,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Obeya for your organisation: ILO helps leadership teams set up and run a strategic Obeya room to see the whole system and learn faster together.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Obeya for your organization: ILO helps leadership teams set up and run a strategic Obeya room to see the whole system and learn faster together.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Books &amp; Resources</title>
@@ -2756,7 +2756,7 @@
 <!-- /wp:paragraph --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Books & Resources</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Books from ILO, with companion pages, plus videos and downloads on learning organisations, Lean and systems thinking.</p>
+<p>Books from ILO, with companion pages, plus videos and downloads on learning organizations, Lean and systems thinking.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn light" href="/contact/">Book a free consultation</a>
@@ -2805,11 +2805,11 @@
 <!-- /wp:html --><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Lærende organisasjoner</h3>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p><em>Learning organisations.</em> The book gives leaders, union representatives and other change leaders the knowledge they need to move from an outdated system of management by objectives, bureaucracy and hierarchy to an organisation that removes waste in all its forms and releases the large, often hidden, resources in every person.</p>
+<p><em>Learning organizations.</em> The book gives leaders, union representatives and other change leaders the knowledge they need to move from an outdated system of management by objectives, bureaucracy and hierarchy to an organization that removes waste in all its forms and releases the large, often hidden, resources in every person.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>It describes the shift from management by objectives to real learning organisations and learning systems, in three parts: <em>Past</em> asks how we ended up here and how we get out; <em>Present</em> is about moving from "implementing Lean" and continuous improvement to becoming a real learning organisation; <em>Future</em> asks how we develop self-organising, open and participatory organisations.</p>
+<p>It describes the shift from management by objectives to real learning organizations and learning systems, in three parts: <em>Past</em> asks how we ended up here and how we get out; <em>Present</em> is about moving from "implementing Lean" and continuous improvement to becoming a real learning organization; <em>Future</em> asks how we develop self-organizing, open and participatory organizations.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>A common thread through the book is systems thinking: awareness of how systems work and how we think about them. To change organisations, we have to change how we think.</p>
+<p>A common thread through the book is systems thinking: awareness of how systems work and how we think about them. To change organizations, we have to change how we think.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn" href="https://www.gyldendal.no/Faglitteratur/OEkonomi-og-administrasjon/Samfunnsoekonomi/Laerende-organisasjoner" target="_blank" rel="noopener">Buy the book</a>
@@ -2827,11 +2827,11 @@
 <!-- /wp:html --><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">LEAN – Ledelse for lærende organisasjoner</h3>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p><em>Lean: leadership for learning organisations.</em> Lean is about creating products and services with the most value and the least waste, by concentrating on flow, open processes and continuous improvement.</p>
+<p><em>Lean: leadership for learning organizations.</em> Lean is about creating products and services with the most value and the least waste, by concentrating on flow, open processes and continuous improvement.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
 <p>The book and its digital resources are made for a breakthrough for Lean: a turning point where continuous improvement and learning at work become everyday practice, and every leader and employee in municipalities and businesses takes part in improvement and renewal. It is about moving from seeing work as efficient execution to seeing work as a learning process.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p><strong>Part I</strong> explains how to develop a breakthrough strategy. <strong>Part II</strong> covers the methods and tools for introducing and developing Lean in a municipality or private business. <strong>Part III</strong>, new in this edition, is about real learning organisations: learning leadership and the use of mentoring, coaching and problem-solving dialogue.</p>
+<p><strong>Part I</strong> explains how to develop a breakthrough strategy. <strong>Part II</strong> covers the methods and tools for introducing and developing Lean in a municipality or private business. <strong>Part III</strong>, new in this edition, is about real learning organizations: learning leadership and the use of mentoring, coaching and problem-solving dialogue.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn" href="https://www.gyldendal.no/Faglitteratur/Arbeidsliv/Ledelse/Lean2" target="_blank" rel="noopener">Buy the book</a>
@@ -2950,7 +2950,7 @@
 <div class="wp-block-group pdf-group"><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Lean Leadership – Part I: Leadership and culture</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"note"} -->
-<p class="note">Course material in Norwegian from the programme “Lean leadership for learning organisations”.</p>
+<p class="note">Course material in Norwegian from the programme “Lean leadership for learning organizations”.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <ul class="pdf-list"><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/del-1-innhold.pdf">Contents of Part I – Leadership and culture</a><span>PDF · 27 KB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/forelesningsnotat-1-kap-1-3.pdf">Lecture notes #1, chapters 1–3</a><span>PDF · 5.9 MB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/hva-er-lean.pdf">What is Lean?</a><span>PDF · 14.4 MB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/lean-ledelse-historisk-bakgrunn.pdf">Lean leadership – historical background</a><span>PDF · 11.3 MB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/intro-til-lean-ledelse.pdf">Introduction to Lean leadership</a><span>PDF · 12.0 MB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/oppbygging-av-lean-ledelse-programmet.pdf">How the Lean leadership programme is structured</a><span>PDF · 14.6 MB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/planlegging-for-gjennombrudd.pdf">Planning for a breakthrough</a><span>PDF · 9.5 MB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/masterplan-og-hoshin-ledelse.pdf">Master plan and Hoshin leadership</a><span>PDF · 16.4 MB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/lean-speilet.pdf">The Lean Mirror</a><span>PDF · 453 KB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/lean-speil-mal.pdf">Template: Lean Mirror</a><span>PDF · 50 KB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/mal-for-selvvurdering.pdf">Self-assessment template (basic)</a><span>PDF · 48 KB · Norwegian</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/det-uslaaelige-arbeidslaget.pdf">The unbeatable work team</a><span>PDF · 240 KB · Norwegian</span></li></ul>
 <!-- /wp:html --></div>
@@ -2976,7 +2976,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"note"} -->
 <p class="note">Articles and reports by other authors that the book pages refer to.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
-<ul class="pdf-list"><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/laloux-reinventing-organizations-summary-changefactory.pdf">Summary of Laloux, Reinventing Organizations</a><span>PDF · 1.4 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/vmcl-build-an-adaptive-organization.pdf">VMCL: build an adaptive organisation</a><span>PDF · 704 KB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/tanaka-obeya-pdma-visions-2009.pdf">Tanaka: the Obeya room (PDMA Visions, 2009)</a><span>PDF · 3.7 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/cabrera-why-you-should-map.pdf">Derek Cabrera: why you should map systems</a><span>PDF · 1.6 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/systems-thinking-skills-map.pdf">A3 notes: System of Profound Knowledge</a><span>PDF · 1.1 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/rother-toyota-practice-article.pdf">Mike Rother: study of Toyota Kata practice</a><span>PDF · 4.5 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/digital-obeya-rooms-paper.pdf">Exploring digital Obeya rooms (research paper)</a><span>PDF · 912 KB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/vint-fourth-industrial-revolution.pdf">VINT: the fourth industrial revolution</a><span>PDF · 6.3 MB</span></li></ul>
+<ul class="pdf-list"><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/laloux-reinventing-organizations-summary-changefactory.pdf">Summary of Laloux, Reinventing Organizations</a><span>PDF · 1.4 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/vmcl-build-an-adaptive-organization.pdf">VMCL: build an adaptive organization</a><span>PDF · 704 KB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/tanaka-obeya-pdma-visions-2009.pdf">Tanaka: the Obeya room (PDMA Visions, 2009)</a><span>PDF · 3.7 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/cabrera-why-you-should-map.pdf">Derek Cabrera: why you should map systems</a><span>PDF · 1.6 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/systems-thinking-skills-map.pdf">A3 notes: System of Profound Knowledge</a><span>PDF · 1.1 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/rother-toyota-practice-article.pdf">Mike Rother: study of Toyota Kata practice</a><span>PDF · 4.5 MB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/digital-obeya-rooms-paper.pdf">Exploring digital Obeya rooms (research paper)</a><span>PDF · 912 KB</span></li><li><i class="ft ft-pdf" aria-hidden="true">PDF</i><a href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/vint-fourth-industrial-revolution.pdf">VINT: the fourth industrial revolution</a><span>PDF · 6.3 MB</span></li></ul>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -2990,7 +2990,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -3018,7 +3018,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Books from ILO with companion pages, a video library and downloadable material on learning organisations, Lean and systems thinking.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Books from ILO with companion pages, a video library and downloadable material on learning organizations, Lean and systems thinking.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Sensei Mentorship</title>
@@ -3082,7 +3082,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -3187,7 +3187,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"svc-tile-tag"} -->
 <p class="svc-tile-tag">From seeing work as execution to seeing work as continuous learning and improvement.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>Learning Culture Transformation (LCT) is the shift from seeing work as execution to seeing work as continuous learning and improvement – seeing the organisation as a complex adaptive system that adapts to change through learning.</p>
+<p>Learning Culture Transformation (LCT) is the shift from seeing work as execution to seeing work as continuous learning and improvement – seeing the organization as a complex adaptive system that adapts to change through learning.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn" href="/learning-culture/">More about Learning Culture Transformation <span aria-hidden="true">→</span></a>
@@ -3207,7 +3207,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"svc-tile-tag"} -->
 <p class="svc-tile-tag">The “big room” where leaders see the whole picture and solve problems together.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>Obeya is a visual room for collaboration between the different functions of an organisation, and an architecture for radically better collaboration across boundaries.</p>
+<p>Obeya is a visual room for collaboration between the different functions of an organization, and an architecture for radically better collaboration across boundaries.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn" href="/obeya/">More about Obeya <span aria-hidden="true">→</span></a>
@@ -3234,7 +3234,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -3262,7 +3262,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[How the Institute for Learning Organisations helps: sensei mentorship, training, learning culture and Obeya.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[How the Institute for Learning Organizations helps: sensei mentorship, training, learning culture and Obeya.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Training</title>
@@ -3309,7 +3309,7 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"about-side","layout":{"type":"default"}} -->
 <div class="wp-block-group about-side"><!-- wp:paragraph -->
-<p>Every programme is tailored to the needs of your organisation. Choose the format that fits your team:</p>
+<p>Every programme is tailored to the needs of your organization. Choose the format that fits your team:</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"about-ways","layout":{"type":"default"}} -->
 <div class="wp-block-group about-ways"><!-- wp:html -->
 <a href="#on-site"><span class="about-way-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span><span><b>On-site training</b><small>An expert comes to your company</small></span><i aria-hidden="true">→</i></a>
@@ -3338,7 +3338,7 @@
     <img src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/piemonte.jpg" alt="Vineyards in Piemonte, Italy" loading="lazy">
     <div><span class="eyebrow">Off-site Training</span><h2>A change of scenery helps open the mind</h2>
       <p class="lead">Take your team off-site to ILO's Albergo del Vino, surrounded by the vineyards of Piemonte, Italy.</p>
-      <p>Here your team can fully focus on "learning how to learn together". Training programs are tailored to the needs of your organisation and cover all key concepts to help participants become systems thinkers. This off-site program is excellent for team building too.</p>
+      <p>Here your team can fully focus on "learning how to learn together". Training programs are tailored to the needs of your organization and cover all key concepts to help participants become systems thinkers. This off-site program is excellent for team building too.</p>
       <p>In advance of your visit we will discuss the goals and needs of your team. From this we will create a custom program so that your team receives exactly what it needs.</p>
       <div class="btn-row"><a class="btn" href="/contact/">Plan an off-site programme</a></div></div>
   </div>
@@ -3353,7 +3353,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"lead"} -->
 <p class="lead">Crucial to learning is to go and see, communicate and learn from practitioners.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>We provide training and learning in partnership with leading companies and municipalities in Norway, Italy and the UK in the field of Lean and learning culture. We organize visits to relevant organisations so participants get a chance to see how improvement and change are made, and discuss specific case studies with the transformation leaders behind them. This combined training and gemba walks provide the ultimate learning experience.</p>
+<p>We provide training and learning in partnership with leading companies and municipalities in Norway, Italy and the UK in the field of Lean and learning culture. We organize visits to relevant organizations so participants get a chance to see how improvement and change are made, and discuss specific case studies with the transformation leaders behind them. This combined training and gemba walks provide the ultimate learning experience.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn" href="/contact/">Get in touch</a>
@@ -3371,7 +3371,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -3766,7 +3766,7 @@
 <!-- wp:group {"tagName":"section","className":"section alt chap-section","layout":{"type":"default"}} -->
 <section class="wp-block-group section alt chap-section"><!-- wp:group {"className":"container chap-layout","layout":{"type":"default"}} -->
 <div class="wp-block-group container chap-layout"><!-- wp:html -->
-<nav class="chap-nav" aria-label="Contents"><b>Contents</b><a href="#the-book-at-a-glance"><span>·</span>The book at a glance</a><a href="#introduction-why-obeya-and-why-now"><span>·</span>Introduction: Why Obeya and why now?</a><a href="#key-resources"><span>·</span>Key resources</a><a href="#chapter-1"><span>1</span>What is a learning organisation?</a><a href="#chapter-2"><span>2</span>Obeya: see together, think together, try together</a><a href="#chapter-3"><span>3</span>What can we learn from Toyota?</a><a href="#chapter-4"><span>4</span>See together: why consensus?</a><a href="#chapter-5"><span>5</span>Think together</a><a href="#chapter-6"><span>6</span>Without practice, no knowledge</a><a href="#chapter-7"><span>7</span>Strategy Obeya- Hoshin kanri</a><a href="#chapter-8"><span>8</span>Digital Obeya</a><b class="part">Part II – Methods and practice</b><a href="#chapter-9"><span>9</span>Planning for Obeya</a><a href="#chapter-10"><span>10</span>Jig 1: Line of sight</a><a href="#chapter-11"><span>11</span>Understanding systems</a><a href="#chapter-12"><span>12</span>Jig 3 Learning</a><a href="#chapter-13"><span>13</span>Learning Culture Mirror</a><a href="#downloads"><span>·</span>Downloads</a><a href="#videos"><span>·</span>Videos</a></nav>
+<nav class="chap-nav" aria-label="Contents"><b>Contents</b><a href="#the-book-at-a-glance"><span>·</span>The book at a glance</a><a href="#introduction-why-obeya-and-why-now"><span>·</span>Introduction: Why Obeya and why now?</a><a href="#key-resources"><span>·</span>Key resources</a><a href="#chapter-1"><span>1</span>What is a learning organization?</a><a href="#chapter-2"><span>2</span>Obeya: see together, think together, try together</a><a href="#chapter-3"><span>3</span>What can we learn from Toyota?</a><a href="#chapter-4"><span>4</span>See together: why consensus?</a><a href="#chapter-5"><span>5</span>Think together</a><a href="#chapter-6"><span>6</span>Without practice, no knowledge</a><a href="#chapter-7"><span>7</span>Strategy Obeya- Hoshin kanri</a><a href="#chapter-8"><span>8</span>Digital Obeya</a><b class="part">Part II – Methods and practice</b><a href="#chapter-9"><span>9</span>Planning for Obeya</a><a href="#chapter-10"><span>10</span>Jig 1: Line of sight</a><a href="#chapter-11"><span>11</span>Understanding systems</a><a href="#chapter-12"><span>12</span>Jig 3 Learning</a><a href="#chapter-13"><span>13</span>Learning Culture Mirror</a><a href="#downloads"><span>·</span>Downloads</a><a href="#videos"><span>·</span>Videos</a></nav>
 <!-- /wp:html --><!-- wp:group {"className":"chap-list","layout":{"type":"default"}} -->
 <div class="wp-block-group chap-list"><!-- wp:group {"tagName":"article","anchor":"the-book-at-a-glance","className":"chap","layout":{"type":"default"}} -->
 <article id="the-book-at-a-glance" class="wp-block-group chap"><!-- wp:heading -->
@@ -3781,9 +3781,9 @@
 <h2 class="wp-block-heading">Introduction: Why Obeya and why now?</h2>
 <!-- /wp:heading --><!-- wp:group {"className":"prose","layout":{"type":"default"}} -->
 <div class="wp-block-group prose"><!-- wp:paragraph -->
-<p>The purpose of this book is to help all types of leaders, managers, trade union representatives and operators, to be able to strengthen the ability to adapt to challenges through to a better learning together. Frederick Laloux writes in his epoch-making re-invention organisations.</p>
+<p>The purpose of this book is to help all types of leaders, managers, trade union representatives and operators, to be able to strengthen the ability to adapt to challenges through to a better learning together. Frederick Laloux writes in his epoch-making re-invention organizations.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>There have been many organisational paradigms (ways of thinking) before, and there will be new in the future organisations". Organisations will change because they have to, such as Charles Darwin in his time formulated in relation to species. System thinkers with Obeya will help with the transition from traditional</p>
+<p>There have been many organizational paradigms (ways of thinking) before, and there will be new in the future organizations". Organizations will change because they have to, such as Charles Darwin in his time formulated in relation to species. System thinkers with Obeya will help with the transition from traditional</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
 <p>management to the a dynamic development and learning systems. There are several important sources you can look up here. But I recommend you to start by reading Dr. Deming´s New Economics. If you haven't read it by now, order it!.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
@@ -3822,18 +3822,18 @@
 <article id="chapter-1" class="wp-block-group chap"><!-- wp:html -->
 <span class="num">Chapter 1</span>
 <!-- /wp:html --><!-- wp:heading -->
-<h2 class="wp-block-heading">What is a learning organisation?</h2>
+<h2 class="wp-block-heading">What is a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:group {"className":"prose","layout":{"type":"default"}} -->
 <div class="wp-block-group prose"><!-- wp:paragraph -->
-<p>A learning organisation is a complex system that is able to adapt through joint learning.</p>
+<p>A learning organization is a complex system that is able to adapt through joint learning.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>Here we use a framework called VCML. This is essentially the framework for ALL organisations. But by being aware of this, we put the organisation in a very position to learn.</p>
+<p>Here we use a framework called VCML. This is essentially the framework for ALL organizations. But by being aware of this, we put the organization in a very position to learn.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <figure class="diagram"><svg viewBox="0 0 900 300" role="img" aria-label="VMCL: learning improves capacity, capacity carries out the mission, the mission reaches the vision"><defs><marker id="dg1a" viewBox="0 0 10 10" refx="7" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#078586"/></marker><marker id="dg1g" viewBox="0 0 10 10" refx="7" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b76"/></marker><filter id="dg1s" x="-20%" y="-20%" width="140%" height="160%"><fedropshadow dx="0" dy="8" stddeviation="10" flood-color="#0b4f5c" flood-opacity=".18"></fedropshadow></filter></defs><path d="M56,30 H200 V124 Q200,140 184,140 H40 V46 Q40,30 56,30 Z" fill="#0b4f5c" filter="url(#dg1s)"/><text text-anchor="middle" dominant-baseline="middle" font-family="League Spartan, Inter, sans-serif" font-size="40" font-weight="800" fill="#fff"><tspan x="120" y="70.0">V</tspan></text><text text-anchor="middle" dominant-baseline="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#e6f3f3"><tspan x="120" y="112.0">VISION</tspan></text><text text-anchor="middle" dominant-baseline="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#23303b"><tspan x="120" y="176.0">To reach the</tspan><tspan x="120" y="196.0">desired state</tspan></text><path d="M276,30 H420 V124 Q420,140 404,140 H260 V46 Q260,30 276,30 Z" fill="#0b6f73" filter="url(#dg1s)"/><text text-anchor="middle" dominant-baseline="middle" font-family="League Spartan, Inter, sans-serif" font-size="40" font-weight="800" fill="#fff"><tspan x="340" y="70.0">M</tspan></text><text text-anchor="middle" dominant-baseline="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#e6f3f3"><tspan x="340" y="112.0">MISSION</tspan></text><text text-anchor="middle" dominant-baseline="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#23303b"><tspan x="340" y="176.0">To carry out</tspan><tspan x="340" y="196.0">the mission</tspan></text><path d="M496,30 H640 V124 Q640,140 624,140 H480 V46 Q480,30 496,30 Z" fill="#078586" filter="url(#dg1s)"/><text text-anchor="middle" dominant-baseline="middle" font-family="League Spartan, Inter, sans-serif" font-size="40" font-weight="800" fill="#fff"><tspan x="560" y="70.0">C</tspan></text><text text-anchor="middle" dominant-baseline="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#e6f3f3"><tspan x="560" y="112.0">CAPACITY</tspan></text><text text-anchor="middle" dominant-baseline="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#23303b"><tspan x="560" y="176.0">To improve our</tspan><tspan x="560" y="196.0">capacity and culture</tspan></text><path d="M716,30 H860 V124 Q860,140 844,140 H700 V46 Q700,30 716,30 Z" fill="#b9741a" filter="url(#dg1s)"/><text text-anchor="middle" dominant-baseline="middle" font-family="League Spartan, Inter, sans-serif" font-size="40" font-weight="800" fill="#fff"><tspan x="780" y="70.0">L</tspan></text><text text-anchor="middle" dominant-baseline="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#e6f3f3"><tspan x="780" y="112.0">LEARNING</tspan></text><text text-anchor="middle" dominant-baseline="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#23303b"><tspan x="780" y="176.0">To develop</tspan><tspan x="780" y="196.0">knowledge</tspan></text><path d="M305,228 V262 Q305,282 285,282 H175 Q155,282 155,262 V232" fill="none" stroke="#078586" stroke-width="6" stroke-linecap="round" marker-end="url(#dg1a)"/><path d="M525,228 V262 Q525,282 505,282 H395 Q375,282 375,262 V232" fill="none" stroke="#078586" stroke-width="6" stroke-linecap="round" marker-end="url(#dg1a)"/><path d="M745,228 V262 Q745,282 725,282 H615 Q595,282 595,262 V232" fill="none" stroke="#078586" stroke-width="6" stroke-linecap="round" marker-end="url(#dg1a)"/></svg><figcaption>VMCL: learning improves capacity, capacity carries out the mission, the mission reaches the vision</figcaption></figure>
 <!-- /wp:html --><!-- wp:html -->
-<a class="source-card source-card--video" href="https://www.youtube.com/watch?v=eXdzKBWDraM" target="_blank" rel="noopener"><span class="source-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="source-card-body"><span class="source-card-eyebrow">Video</span><b>Peter Senge on learning organisations</b><span>Peter M. Senge is a pioneer in learning organisations. One of his lectures that is useful to take with you.</span></span><span class="source-card-go">Watch ↗</span></a>
+<a class="source-card source-card--video" href="https://www.youtube.com/watch?v=eXdzKBWDraM" target="_blank" rel="noopener"><span class="source-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="source-card-body"><span class="source-card-eyebrow">Video</span><b>Peter Senge on learning organizations</b><span>Peter M. Senge is a pioneer in learning organizations. One of his lectures that is useful to take with you.</span></span><span class="source-card-go">Watch ↗</span></a>
 <!-- /wp:html --><!-- wp:paragraph -->
-<p>The framework for every organisation is VMCL or fission mission - Capability Systems and Learning. Capacity and culture are our organisation with people, equipment, procedures, materials, knowledge, etc. It is what we are. Learning is how we optimise and improve our capacity to carry out our mission and achieve our vision. </p>
+<p>The framework for every organization is VMCL or fission mission - Capability Systems and Learning. Capacity and culture are our organization with people, equipment, procedures, materials, knowledge, etc. It is what we are. Learning is how we optimise and improve our capacity to carry out our mission and achieve our vision. </p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <a class="source-card source-card--doc" href="https://bigtex79.github.io/learnorg.global/preview/site/assets/pdf/vmcl-build-an-adaptive-organization.pdf"><span class="source-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><span class="source-card-body"><span class="source-card-eyebrow">PDF</span><b>Overview of the VMCL</b><span>The VMCL framework on one page.</span></span><span class="source-card-go">Open</span></a>
 <!-- /wp:html --></div>
@@ -4184,7 +4184,7 @@
 <!-- /wp:html --><!-- wp:html -->
 <a class="vid-card" href="https://www.youtube.com/watch?v=Zs3ML5ZJ_QY" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/video-covers/net1.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></span><span class="vid-meta"><span class="vid-tag">Video</span><span class="vid-go">Watch on YouTube ↗</span></span></a>
 <!-- /wp:html --><!-- wp:html -->
-<a class="vid-card" href="https://www.youtube.com/watch?v=eXdzKBWDraM" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/video-covers/senge.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></span><span class="vid-meta"><span class="vid-tag">Lecture</span><b>Peter Senge on learning organisations</b><span class="vid-go">Watch on YouTube ↗</span></span></a>
+<a class="vid-card" href="https://www.youtube.com/watch?v=eXdzKBWDraM" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/video-covers/senge.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></span><span class="vid-meta"><span class="vid-tag">Lecture</span><b>Peter Senge on learning organizations</b><span class="vid-go">Watch on YouTube ↗</span></span></a>
 <!-- /wp:html --><!-- wp:html -->
 <a class="vid-card" href="https://www.youtube.com/watch?v=7hdmZ_Am_RI" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/video-covers/net2.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></span><span class="vid-meta"><span class="vid-tag">Video</span><span class="vid-go">Watch on YouTube ↗</span></span></a>
 <!-- /wp:html --></div>
@@ -4202,7 +4202,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -4289,7 +4289,7 @@
 <h2 class="wp-block-heading">Introduksjon: Hvorfor Obeya og hvorfor nå?</h2>
 <!-- /wp:heading --><!-- wp:group {"className":"prose","layout":{"type":"default"}} -->
 <div class="wp-block-group prose"><!-- wp:paragraph -->
-<p>Formålet med denne boka er å sette alle typer ledere, tillitsvalgte og operatører i stand til å forsterke evnen til å tilpasse seg utfordringer og en ringer gjennom å bli bedre til å lære sammen. Frederick Laloux skriver i sin epokegjørende bok Reinvention Organisations. "Det har vært mange organisasjonsparadigmer (tenkemåter) før og det vil komme nye i fremtiden". Organisasjoner endrer seg fordi de må, slik Charles Darwin i sin tid formulerte det i forhold til arter. Systemtenkning med Obeya skal hjelpe til med overgangen fra tradisjonell målstyring til utvikling av dynamiske og lærende systemer. Det er flere viktige kilder dere kan søke opp her. Men jeg anbefaler dere å starte med å lese Dr. Demings New Economics. (Hvis dere ikke har den, bestill!</p>
+<p>Formålet med denne boka er å sette alle typer ledere, tillitsvalgte og operatører i stand til å forsterke evnen til å tilpasse seg utfordringer og en ringer gjennom å bli bedre til å lære sammen. Frederick Laloux skriver i sin epokegjørende bok Reinvention Organizations. "Det har vært mange organisasjonsparadigmer (tenkemåter) før og det vil komme nye i fremtiden". Organisasjoner endrer seg fordi de må, slik Charles Darwin i sin tid formulerte det i forhold til arter. Systemtenkning med Obeya skal hjelpe til med overgangen fra tradisjonell målstyring til utvikling av dynamiske og lærende systemer. Det er flere viktige kilder dere kan søke opp her. Men jeg anbefaler dere å starte med å lese Dr. Demings New Economics. (Hvis dere ikke har den, bestill!</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <a class="source-card source-card--book" href="https://www.amazon.com/New-Economics-Industry-Government-Education/dp/0262541165" target="_blank" rel="noopener"><span class="source-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h6"/></svg></span><span class="source-card-body"><span class="source-card-eyebrow">Anbefalt bok</span><b>The New Economics – W. Edwards Deming</b><span>Boka vi anbefaler å starte med.</span></span><span class="source-card-go">Bestill ↗</span></a>
 <!-- /wp:html --><!-- wp:paragraph -->
@@ -4771,11 +4771,11 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Obeya – faster learning together</h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"lead"} -->
-<p class="lead">Obeya is a visual room for collaboration between the different functions of an organisation. Obeya is an architecture for radically better collaboration across boundaries.</p>
+<p class="lead">Obeya is a visual room for collaboration between the different functions of an organization. Obeya is an architecture for radically better collaboration across boundaries.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
 <p>By visualizing (seeing together), reflecting and trying out solutions, we learn faster and waste less time on papers sent back and forth. Obeya is also the room for developing a better understanding of systems: better systems thinking.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>At our seminars we learn about Obeya and share experience between organisations. We are only at the start of this next Lean journey, which will give us dramatically better learning.</p>
+<p>At our seminars we learn about Obeya and share experience between organizations. We are only at the start of this next Lean journey, which will give us dramatically better learning.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn" href="/contact/">Contact us</a>
@@ -4794,7 +4794,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -4822,7 +4822,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Obeya Day Seminar: Obeya – faster learning together. A seminar on Obeya from the Institute for Learning Organisations.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Obeya Day Seminar: Obeya – faster learning together. A seminar on Obeya from the Institute for Learning Organizations.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Trippel L – Learning Leadership</title>
@@ -4834,7 +4834,7 @@
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Trippel L – Learning Leadership</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>A course run jointly by the Institute for Learning Organisations and Flowit.</p>
+<p>A course run jointly by the Institute for Learning Organizations and Flowit.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn light" href="/contact/">Book a free consultation</a>
@@ -4849,11 +4849,11 @@
 <div class="wp-block-group prose"><!-- wp:paragraph {"className":"note"} -->
 <p class="note">The course ran from December 2023 to June 2024. Get in touch to hear when it runs next.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"lead"} -->
-<p class="lead">More than ever, we need to improve the quality of our leadership. Learning leadership sets off a chain reaction of improvement and learning. Every organisation is a "complex adaptive system" where faster learning together is the key to success. It starts with how we think: developing mental models that are closer to how reality really is. This course is about understanding systems, and understanding and improving our thinking.</p>
+<p class="lead">More than ever, we need to improve the quality of our leadership. Learning leadership sets off a chain reaction of improvement and learning. Every organization is a "complex adaptive system" where faster learning together is the key to success. It starts with how we think: developing mental models that are closer to how reality really is. This course is about understanding systems, and understanding and improving our thinking.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>The programme is a collaboration between the Institute for Learning Organisations and Flowit. Its content was developed partly through a "PhD" programme Bjarne Berg Wig completed with the Cabrera Research Lab in Boston, and partly through two R&amp;D programmes supported by the Research Council of Norway. The first programme (2020–2022) produced a method for identifying strong adaptive learning cultures (the LOS mirror). The second, ALIOS (accelerated learning in organisations and society), is developing methods for greater thinking maturity, systems thinking and systems leadership, drawing on the world's leading research in the field. Guest lecturers come from the ALIOS R&amp;D team: Sidsel W. Storaas, Johannes Borge, Kari Heggholmen, Einar Jørgensen and John Richard Hansen.</p>
+<p>The programme is a collaboration between the Institute for Learning Organizations and Flowit. Its content was developed partly through a "PhD" programme Bjarne Berg Wig completed with the Cabrera Research Lab in Boston, and partly through two R&amp;D programmes supported by the Research Council of Norway. The first programme (2020–2022) produced a method for identifying strong adaptive learning cultures (the LOS mirror). The second, ALIOS (accelerated learning in organizations and society), is developing methods for greater thinking maturity, systems thinking and systems leadership, drawing on the world's leading research in the field. Guest lecturers come from the ALIOS R&amp;D team: Sidsel W. Storaas, Johannes Borge, Kari Heggholmen, Einar Jørgensen and John Richard Hansen.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>The course takes you a significant step further: personally, because you think better and more consciously, and for your organisation, because your leadership has far greater impact. As on earlier Lean courses, we link learning to the real challenges you face, so the course works twice over. All participants have several years of Lean and continuous improvement in their own organisations. The Trippel L programme aims to release potential in you and your colleagues that you hardly thought possible.</p>
+<p>The course takes you a significant step further: personally, because you think better and more consciously, and for your organization, because your leadership has far greater impact. As on earlier Lean courses, we link learning to the real challenges you face, so the course works twice over. All participants have several years of Lean and continuous improvement in their own organizations. The Trippel L programme aims to release potential in you and your colleagues that you hardly thought possible.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
 <p>A major benefit for you will be studying alongside some of Norway's best in the field.</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
@@ -4864,7 +4864,7 @@
 <!-- /wp:html --><!-- wp:html -->
 <div class="prose" style="margin-top:32px">
   <p>Textbooks are sent out when you have registered. All material is available on a dedicated course portal 24/7. Certificates are presented at the Lean conference in September.</p>
-  <p><strong>Bjarne Berg Wig</strong>, Institute for Learning Organisations · <strong>Thorleif K. Sire</strong>, Flowit</p>
+  <p><strong>Bjarne Berg Wig</strong>, Institute for Learning Organizations · <strong>Thorleif K. Sire</strong>, Flowit</p>
   </div>
 <!-- /wp:html --></div>
 <!-- /wp:group --></section>
@@ -4877,7 +4877,7 @@
 <img class="cta-petals" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/ilo-petals.png" alt="" aria-hidden="true">
 <!-- /wp:html --><!-- wp:group {"className":"cta-text","layout":{"type":"default"}} -->
 <div class="wp-block-group cta-text"><!-- wp:heading -->
-<h2 class="wp-block-heading">Ready to build a learning organisation?</h2>
+<h2 class="wp-block-heading">Ready to build a learning organization?</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
 <p>Tell us where you are today, and we will suggest the next step for your team.</p>
 <!-- /wp:paragraph --></div>
@@ -4905,19 +4905,19 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Trippel L – Learning Leadership: a course in systems thinking, learning culture and Obeya from the Institute for Learning Organisations and Flowit.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Trippel L – Learning Leadership: a course in systems thinking, learning culture and Obeya from the Institute for Learning Organizations and Flowit.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title>Om Institute for Learning Organisations</title>
+<title>Om Institute for Learning Organizations</title>
 <dc:creator><![CDATA[ilo]]></dc:creator>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-obeya-wall","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-obeya-wall"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:paragraph {"className":"eyebrow hero-eb"} -->
 <p class="eyebrow hero-eb">Hvem vi er</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading">Om Institute for Learning Organisations</h1>
+<h1 class="wp-block-heading">Om Institute for Learning Organizations</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Menneskene bak Institute for Learning Organisations.</p>
+<p>Menneskene bak Institute for Learning Organizations.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn light" href="/no/contact/">Bestill en gratis samtale</a>
@@ -4934,7 +4934,7 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Vi gjør systemtenkning rimelig og tilgjengelig</h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"lead"} -->
-<p class="lead">Institute for Learning Organisations (ILO) ble etablert for å gjøre kunnskap om systemtenkning rimelig og tilgjengelig. ILO vokste ut av Senter for totalkvalitetsledelse i Norge.</p>
+<p class="lead">Institute for Learning Organizations (ILO) ble etablert for å gjøre kunnskap om systemtenkning rimelig og tilgjengelig. ILO vokste ut av Senter for totalkvalitetsledelse i Norge.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"about-facts","layout":{"type":"default"}} -->
 <div class="wp-block-group about-facts"><!-- wp:group {"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:html -->
@@ -5125,7 +5125,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Møt Institute for Learning Organisations: Bjarne Berg Wig og Samer Hamadeh.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Møt Institute for Learning Organizations: Bjarne Berg Wig og Samer Hamadeh.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Kontakt</title>
@@ -5146,7 +5146,7 @@
 <section class="wp-block-group section"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:group {"className":"section-head","layout":{"type":"default"}} -->
 <div class="wp-block-group section-head"><!-- wp:paragraph {"className":"lead"} -->
-<p class="lead">Bestill en gratis samtale med Institute for Learning Organisations, eller spør oss om mentorskap, e-læring, opplæring og bøker.</p>
+<p class="lead">Bestill en gratis samtale med Institute for Learning Organizations, eller spør oss om mentorskap, e-læring, opplæring og bøker.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"contact-grid","layout":{"type":"default"}} -->
 <div class="wp-block-group contact-grid"><!-- wp:group {"className":"contact-item","layout":{"type":"default"}} -->
@@ -5187,7 +5187,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Kontakt Institute for Learning Organisations.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Kontakt Institute for Learning Organizations.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Kurs og arrangementer</title>
@@ -5367,7 +5367,7 @@
 <!-- /wp:heading --><!-- wp:html -->
 <div class="meta">Desember 2023 – juni 2024 · Nettbasert og i Drammen, Bergen og Haugesund</div>
 <!-- /wp:html --><!-- wp:paragraph -->
-<p>Kursprogram fra Institute for Learning Organisations og Flowit, i tre moduler: Lean og systemtenkning, læringskultur og Obeya, og lærende lederskap. Samlingene var på Aker Tranby ved Drammen, hos Toyota Jæger Automobil i Bergen og hos Flowit i Haugesund, og sertifikatene ble delt ut på Lean-konferansen i Stavanger i september 2024.</p>
+<p>Kursprogram fra Institute for Learning Organizations og Flowit, i tre moduler: Lean og systemtenkning, læringskultur og Obeya, og lærende lederskap. Samlingene var på Aker Tranby ved Drammen, hos Toyota Jæger Automobil i Bergen og hos Flowit i Haugesund, og sertifikatene ble delt ut på Lean-konferansen i Stavanger i september 2024.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"event","layout":{"type":"default"}} -->
@@ -5415,7 +5415,7 @@
 <!-- /wp:heading --><!-- wp:html -->
 <div class="meta">4.–8. mai 2021 · Via Toetto 5, Castelnuovo Calcea, Italia</div>
 <!-- /wp:html --><!-- wp:paragraph -->
-<p>FlowIT og TPM Lean brukernettverket inviterte, sammen med Institute for Learning Organisations, til studietur med vekt på systemledelse og coaching.</p>
+<p>FlowIT og TPM Lean brukernettverket inviterte, sammen med Institute for Learning Organizations, til studietur med vekt på systemledelse og coaching.</p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <img class="event-img" src="https://bigtex79.github.io/learnorg.global/preview/site/assets/img/piemonte.jpg" alt="" loading="lazy">
 <!-- /wp:html --></div>
@@ -5433,7 +5433,7 @@
 <!-- /wp:heading --><!-- wp:html -->
 <div class="meta">23.–27. september 2020 · Albergo del Vino, Castelnuovo Calcea, Italia</div>
 <!-- /wp:html --><!-- wp:paragraph -->
-<p>Samarbeidsutvikling Norge og TPM Lean brukernettverket inviterte, sammen med Institute for Learning Organisations, til studietur med vekt på coaching og systemtenkning, for alle som vil utvikle seg innen ledelse og Lean.</p>
+<p>Samarbeidsutvikling Norge og TPM Lean brukernettverket inviterte, sammen med Institute for Learning Organizations, til studietur med vekt på coaching og systemtenkning, for alle som vil utvikle seg innen ledelse og Lean.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"event","layout":{"type":"default"}} -->
@@ -5491,7 +5491,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Kurs, seminarer og arrangementer fra Institute for Learning Organisations, med tidligere arrangementer og studieturer.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Kurs, seminarer og arrangementer fra Institute for Learning Organizations, med tidligere arrangementer og studieturer.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Transformasjon av læringskultur</title>
@@ -6236,7 +6236,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Slik hjelper Institute for Learning Organisations: sensei-mentorskap, opplæring, læringskultur og Obeya.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Slik hjelper Institute for Learning Organizations: sensei-mentorskap, opplæring, læringskultur og Obeya.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Opplæring</title>
@@ -6381,7 +6381,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 1: Evolusjonen</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -6593,7 +6593,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 10: Samhandling over grenser</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -6673,7 +6673,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 11: Ledelse for lærende organisasjoner</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -6759,7 +6759,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 12: Lærende strategiledelse</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -6841,7 +6841,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 2: Drivere for forandring</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -7013,7 +7013,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 3: Fra mekanisk tenkning til systemtenkning</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -7167,7 +7167,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 4: Ekte og falsk Lean</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -7281,7 +7281,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 5: Fundamentet i god Lean-praksis</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -7391,7 +7391,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 6: Den umistelige norske modellen</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -7463,7 +7463,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 7: Hva er en lærende organisasjon?</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -7617,7 +7617,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 8: Systemtenkning gjort enkelt</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -7689,7 +7689,7 @@
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"page-hero bg-desk-laptop","layout":{"type":"default"}} -->
 <section class="wp-block-group page-hero bg-desk-laptop"><!-- wp:group {"className":"container","layout":{"type":"default"}} -->
 <div class="wp-block-group container"><!-- wp:html -->
-<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organisations</a>
+<a class="eyebrow hero-eb" href="/book-resources/laerende-organisasjoner/">Learning Organizations</a>
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Kapittel 9: Lærende hverdag</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -7839,7 +7839,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Obeya dagseminar: Obeya – raskere felles læring. Fagseminar om Obeya fra Institute for Learning Organisations.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Obeya dagseminar: Obeya – raskere felles læring. Fagseminar om Obeya fra Institute for Learning Organizations.]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
 <title>Trippel L – Lærende lederskap</title>
@@ -7851,7 +7851,7 @@
 <!-- /wp:html --><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Trippel L – Lærende lederskap</h1>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Et kurs i samarbeid mellom Institute for Learning Organisations og Flowit.</p>
+<p>Et kurs i samarbeid mellom Institute for Learning Organizations og Flowit.</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"btn-row","layout":{"type":"default"}} -->
 <div class="wp-block-group btn-row"><!-- wp:html -->
 <a class="btn light" href="/no/contact/">Bestill en gratis samtale</a>
@@ -7868,7 +7868,7 @@
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"lead"} -->
 <p class="lead">Mer enn noen gang trenger vi å forbedre kvalitet i vårt lederskap. Lærende lederskap utløser en kjedereaksjon av forbedringer og læring. Alle virksomheter er «komplekse tilpasningssystemer» der raskere felles læring er nøkkelen til suksess. Det starter med hvordan vi tenker: utvikling av mentale modeller som er tettere på hvordan virkeligheten egentlig er. Dette kurset handler om å forstå systemer og å forstå og forbedre vår tenkning.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>Programmet er et samarbeid mellom Institute for Learning Organisations og Flowit. Det faglige innholdet er blant annet utviklet som del av et «PhD»-program som Bjarne Berg Wig har gått i regi av Cabrera Research Lab i Boston, og som del av to F&amp;U-programmer støttet av Norges forskningsråd. Det første programmet (2020–2022) resulterte i metodikk for å identifisere sterke adaptive læringskulturer (LOS-speilet). Det andre F&amp;U-programmet, ALIOS (akselerert læring i organisasjoner og samfunn), skal utvikle metoder for bedre tenkemodenhet, systemtenkning og systemledelse, der vi knytter an til verdens ledende forskning på området. Gjesteforelesere kommer fra F&amp;U-teamet i ALIOS: Sidsel W. Storaas, Johannes Borge, Kari Heggholmen, Einar Jørgensen og John Richard Hansen.</p>
+<p>Programmet er et samarbeid mellom Institute for Learning Organizations og Flowit. Det faglige innholdet er blant annet utviklet som del av et «PhD»-program som Bjarne Berg Wig har gått i regi av Cabrera Research Lab i Boston, og som del av to F&amp;U-programmer støttet av Norges forskningsråd. Det første programmet (2020–2022) resulterte i metodikk for å identifisere sterke adaptive læringskulturer (LOS-speilet). Det andre F&amp;U-programmet, ALIOS (akselerert læring i organisasjoner og samfunn), skal utvikle metoder for bedre tenkemodenhet, systemtenkning og systemledelse, der vi knytter an til verdens ledende forskning på området. Gjesteforelesere kommer fra F&amp;U-teamet i ALIOS: Sidsel W. Storaas, Johannes Borge, Kari Heggholmen, Einar Jørgensen og John Richard Hansen.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
 <p>Kurset gir deg et betydelig løft videre, både individuelt ved at du tenker bedre og mer bevisst, og for din virksomhet ved at ditt lederskap får langt større virkning. Som på tidligere Lean-kurs knytter vi læring til de konkrete utfordringene dere står i, så kurset gir dobbel virkning. Alle deltakerne har flere år med Lean og kontinuerlig forbedring i egen virksomhet. Trippel L-programmet skal utløse potensial i deg og dine medarbeidere som du nesten ikke trodde var mulig.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
@@ -7881,7 +7881,7 @@
 <!-- /wp:html --><!-- wp:html -->
 <div class="prose" style="margin-top:32px">
   <p>Lærebøker sendes ut når dere har meldt dere på. Alt materiell er tilgjengelig på egen kursportal 24/7. Sertifikat deles ut på Lean-konferansen i september.</p>
-  <p><strong>Bjarne Berg Wig</strong>, Institute for Learning Organisations · <strong>Thorleif K. Sire</strong>, Flowit</p>
+  <p><strong>Bjarne Berg Wig</strong>, Institute for Learning Organizations · <strong>Thorleif K. Sire</strong>, Flowit</p>
   </div>
 <!-- /wp:html --></div>
 <!-- /wp:group --></section>
@@ -7922,7 +7922,7 @@
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
-<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Trippel L – Lærende lederskap: kurs i systemtenkning, læringskultur og Obeya fra Institute for Learning Organisations og Flowit.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-no]]></wp:meta_value></wp:postmeta><wp:postmeta><wp:meta_key>_ilo_description</wp:meta_key><wp:meta_value><![CDATA[Trippel L – Lærende lederskap: kurs i systemtenkning, læringskultur og Obeya fra Institute for Learning Organizations og Flowit.]]></wp:meta_value></wp:postmeta>
 </item>
 </channel>
 </rss>

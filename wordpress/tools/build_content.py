@@ -218,6 +218,27 @@ def to_blocks(n):
     return html_block(n)
 
 
+US_WORD = re.compile(r"\b(organi)(s)(ations?|ational(?:ly)?|e[sdr]?|ers|ing)\b", re.I)
+
+
+def us_text(t):
+    """organisation -> organization (and organise, organised...), keeping capitals."""
+    return US_WORD.sub(lambda m: m.group(1) + ("Z" if m.group(2) == "S" else "z") + m.group(3), t)
+
+
+def us_html(h):
+    """American spelling in visible text and alt/title/aria-label only; links, block comments untouched."""
+    out = []
+    for part in re.split(r"(<!--.*?-->|<[^>]+>)", h, flags=re.S):
+        if part.startswith("<!--"):
+            out.append(part)
+        elif part.startswith("<"):
+            out.append(re.sub(r'\b(alt|title|aria-label)="([^"]*)"', lambda m: f'{m.group(1)}="{us_text(m.group(2))}"', part))
+        else:
+            out.append(us_text(part))
+    return "".join(out)
+
+
 def convert_page(rel):
     src = open(os.path.join(SITE, rel), encoding="utf-8").read()
     lang = re.search(r'<html lang="([a-z]+)"', src).group(1)
@@ -230,7 +251,8 @@ def convert_page(rel):
     for c in tb.root.children:
         fix_urls(c, page_url)
     blocks = "\n\n".join(b for b in (to_blocks(c) for c in elements(tb.root)) if b)
-    return dict(lang=lang, title=title, content=blocks, desc=html.unescape(desc.group(1)) if desc else "")
+    return dict(lang=lang, title=us_text(title), content=us_html(blocks),
+                desc=us_text(html.unescape(desc.group(1))) if desc else "")
 
 
 # ---------- pages ----------
@@ -334,7 +356,7 @@ def wxr(items):
     return f"""<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
 <channel>
-<title>Institute for Learning Organisations</title>
+<title>Institute for Learning Organizations</title>
 <link>https://learnorg.global</link>
 <description>Better learning shapes the future</description>
 <language>en-GB</language>
