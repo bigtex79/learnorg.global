@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ILO_VERSION', '1.0.2' );
+define( 'ILO_VERSION', '1.1.0' );
 
 /* ---------- Setup ---------- */
 add_action( 'after_setup_theme', function () {
@@ -325,5 +325,106 @@ add_action( 'admin_notices', function () {
 	if ( false !== $fixed ) {
 		delete_transient( 'ilo_us_spelling_notice' );
 		echo '<div class="notice notice-success is-dismissible"><p>' . esc_html( sprintf( 'ILO theme: "Organisations" changed to "Organizations" on %d pages.', (int) $fixed ) ) . '</p></div>';
+	}
+} );
+
+/* ---------- Content updates shipped with the theme ----------
+ * assets/content/update-<version>.json holds pages to create or replace (built by tools/make_content_update.py).
+ * Each file is applied once, the first time the dashboard is opened after the theme is uploaded.
+ * Pictures are pointed at the copies already in the Media Library.
+ */
+function ilo_local_picture_urls( $content ) {
+	return preg_replace_callback(
+		'#https://bigtex79\.github\.io/learnorg\.global/preview/site/assets/img/([^"\'\s)?]+)#',
+		function ( $m ) {
+			global $wpdb;
+			$name = basename( $m[1] );
+			$id   = $wpdb->get_var( $wpdb->prepare( "SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key = '_wp_attached_file' AND ( meta_value = %s OR meta_value LIKE %s ) ORDER BY post_id DESC LIMIT 1", $name, '%/' . $wpdb->esc_like( $name ) ) );
+			if ( $id && ( $url = wp_get_attachment_url( $id ) ) ) {
+				return $url;
+			}
+			if ( file_exists( get_theme_file_path( 'assets/img/' . $name ) ) ) {
+				return get_theme_file_uri( 'assets/img/' . $name );
+			}
+			return $m[0];
+		},
+		$content
+	);
+}
+
+function ilo_apply_content_update( $file ) {
+	global $wpdb;
+	$data = json_decode( file_get_contents( $file ), true );
+	if ( empty( $data['pages'] ) ) {
+		return array( 0, 0 );
+	}
+	$created = 0;
+	$updated = 0;
+	kses_remove_filters();
+	foreach ( $data['pages'] as $p ) {
+		$path    = trim( $p['path'], '/' );
+		$content = ilo_local_picture_urls( $p['content'] );
+		$page    = get_page_by_path( $path, OBJECT, 'page' );
+		if ( $page ) {
+			$wpdb->update( $wpdb->posts, array( 'post_title' => $p['title'], 'post_content' => $content ), array( 'ID' => $page->ID ) );
+			clean_post_cache( $page->ID );
+			$id = $page->ID;
+			$updated++;
+		} else {
+			$parent = 0;
+			if ( false !== strpos( $path, '/' ) ) {
+				$pp = get_page_by_path( dirname( $path ), OBJECT, 'page' );
+				if ( ! $pp ) {
+					continue;
+				}
+				$parent = $pp->ID;
+			}
+			$id = wp_insert_post(
+				array(
+					'post_type'    => 'page',
+					'post_status'  => 'publish',
+					'post_title'   => $p['title'],
+					'post_name'    => basename( $path ),
+					'post_parent'  => $parent,
+					'post_content' => $content,
+				)
+			);
+			if ( ! $id || is_wp_error( $id ) ) {
+				continue;
+			}
+			$wpdb->update( $wpdb->posts, array( 'post_content' => $content ), array( 'ID' => $id ) );
+			clean_post_cache( $id );
+			$created++;
+		}
+		if ( 'nb' === $p['lang'] ) {
+			update_post_meta( $id, '_wp_page_template', 'page-no' );
+		}
+		if ( ! empty( $p['desc'] ) ) {
+			update_post_meta( $id, '_ilo_description', $p['desc'] );
+		}
+	}
+	kses_init_filters();
+	return array( $created, $updated );
+}
+
+add_action( 'admin_init', function () {
+	$done = (array) get_option( 'ilo_content_updates', array() );
+	foreach ( glob( get_theme_file_path( 'assets/content/update-*.json' ) ) as $file ) {
+		$key = basename( $file, '.json' );
+		if ( in_array( $key, $done, true ) ) {
+			continue;
+		}
+		list( $created, $updated ) = ilo_apply_content_update( $file );
+		$done[] = $key;
+		update_option( 'ilo_content_updates', $done );
+		set_transient( 'ilo_content_update_notice', array( $created, $updated ), 300 );
+	}
+}, 20 );
+
+add_action( 'admin_notices', function () {
+	$n = get_transient( 'ilo_content_update_notice' );
+	if ( $n ) {
+		delete_transient( 'ilo_content_update_notice' );
+		echo '<div class="notice notice-success is-dismissible"><p>' . esc_html( sprintf( 'ILO theme: %d new pages added and %d pages updated with the client\'s changes.', (int) $n[0], (int) $n[1] ) ) . '</p></div>';
 	}
 } );

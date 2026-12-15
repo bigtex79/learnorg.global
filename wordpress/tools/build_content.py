@@ -379,6 +379,9 @@ open(os.path.join(OUT, "ilo-1-pages-and-pictures.xml"), "w", encoding="utf-8").w
 # File 2: the downloads (PDFs, Word, PowerPoint, Excel)
 open(os.path.join(OUT, "ilo-2-downloads.xml"), "w", encoding="utf-8").write(wxr([item_att(*x) for x in downloads]))
 json.dump(BG_CLASSES, open(os.path.join(OUT, "bg-classes.json"), "w"), indent=1)
+# Every page as data, for content updates the theme applies to an existing site (tools/make_content_update.py)
+json.dump({p: dict(paths[p], title=TITLES_FIX.get(p, paths[p]["title"])) for p in paths},
+          open(os.path.join(OUT, "pages.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 missing = [a for _, a in att if not os.path.exists(os.path.join(SITE, a))]
 print("missing files:", missing)

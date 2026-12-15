@@ -68,11 +68,20 @@ def footer(page):
     return f"<!-- wp:html -->\n{f}\n<!-- /wp:html -->\n"
 
 
+US_WORD = re.compile(r"\b(organi)(s)(ations?|ational(?:ly)?|e[sdr]?|ers|ing)\b", re.I)
+
+
+def us(t):
+    """American spelling (Organizations) in the visible text of the parts; links are never touched."""
+    return "".join(p if p.startswith("<") else US_WORD.sub(lambda m: m.group(1) + ("Z" if m.group(2) == "S" else "z") + m.group(3), p)
+                   for p in re.split(r"(<[^>]+>)", t))
+
+
 os.makedirs(os.path.join(THEME, "parts"), exist_ok=True)
-open(os.path.join(THEME, "parts/header.html"), "w").write(header("index.html", "en"))
-open(os.path.join(THEME, "parts/header-no.html"), "w").write(header("no/index.html", "no"))
-open(os.path.join(THEME, "parts/footer.html"), "w").write(footer("index.html"))
-open(os.path.join(THEME, "parts/footer-no.html"), "w").write(footer("no/index.html"))
+open(os.path.join(THEME, "parts/header.html"), "w").write(us(header("index.html", "en")))
+open(os.path.join(THEME, "parts/header-no.html"), "w").write(us(header("no/index.html", "no")))
+open(os.path.join(THEME, "parts/footer.html"), "w").write(us(footer("index.html")))
+open(os.path.join(THEME, "parts/footer-no.html"), "w").write(us(footer("no/index.html")))
 
 bg = json.load(open(os.path.join(CONTENT, "bg-classes.json")))
 css = "/* Hero background pictures (the class is set on the section in the page) */\n"
