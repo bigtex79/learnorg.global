@@ -5,7 +5,7 @@ The WordPress version of the learnorg.global redesign (the preview at `/preview/
 | File | What it is |
 | --- | --- |
 | `ilo-theme.zip` | The ILO theme: upload under Appearance → Themes → Add New → Upload Theme |
-| `ilo-1-pages-and-pictures.xml` | All 42 pages (English and Norwegian) and their 57 pictures: Tools → Import → WordPress |
+| `ilo-1-pages-and-pictures.xml` | All 66 pages (English and Norwegian) and their 57 pictures: Tools → Import → WordPress |
 | `ilo-2-downloads.xml` | The 30 PDF, Word, PowerPoint and Excel downloads (125 MB): import after file 1 |
 | `theme-source/` | The theme's files, unzipped |
 | `playground-blueprint.json` | Opens a throwaway test copy in the browser: https://playground.wordpress.net/?blueprint-url=https://bigtex79.github.io/learnorg.global/wordpress/playground-blueprint.json |
@@ -23,4 +23,32 @@ The WordPress version of the learnorg.global redesign (the preview at `/preview/
 ```
 python3 -I tools/build_content.py preview/site <out>   # import files
 python3 -I tools/build_theme.py preview/site theme-source <out>   # header, footer, hero backgrounds
+python3 -I tools/make_content_update.py <out> theme-source <version> <page paths...>   # pages a theme update adds to an existing site
 ```
+
+## Updating a site that is already live
+
+The importer skips pages that already exist, so changes reach a live site through the theme instead:
+upload the new `ilo-theme.zip` (Replace active with uploaded), then open the Dashboard once. Each theme
+version applies its own one-time fixes and shows a green notice:
+
+| Theme | What it does on an existing site |
+|---|---|
+| 1.0.1 | Repairs picture addresses from the first import |
+| 1.0.2 | Changes "Organisations" to "Organizations" in all page text |
+| 1.1.0 | Client changes, December 2026 (below): adds 24 pages and updates 6 (Home, About and Trippel L, in both languages) |
+
+## Client changes, December 2026 (theme 1.1.0)
+
+From the client's change list. `tools/client_update_2026_12.py` applied them to the preview site, in English and Norwegian:
+
+- Home headline "Future prepared systems thinkers" / "Fremtidsrettede systemtenkere"
+- New menu on every page: Services, Research, Courses & Events, Books & Resources, About us, Get in touch
+- New pages: Research overview, Scope 3 Obeya, ALIOS, Brown Belt Cabrera Cohort, Research Summit Piemonte,
+  Obeya Coach, Systems Thinking CHEF Seminar, LC Mirror, and a page each for Bjarne Berg Wig,
+  Samer S. Hamadeh, Halvor Evensen and Gabriela Wig-Hernandez
+- About: the foundation facts and the people section. Trippel L: the three modules
+
+Still to come from the client: the Trippel L PDF, a link for Sidsel (Obeya Coach), the ALIOS "Learn more" link,
+the year and details of the Piemonte summit, text for the CHEF seminar, bios and photos for Halvor and Gabriela,
+and whether Learning Culture Assessment and LC Mirror are the same thing.
