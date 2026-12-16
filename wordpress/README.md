@@ -22,7 +22,7 @@ The WordPress version of the learnorg.global redesign (the preview at `/preview/
 
 ```
 python3 -I tools/build_content.py preview/site <out>   # import files
-python3 -I tools/build_theme.py preview/site theme-source <out>   # header, footer, hero backgrounds
+python3 -I tools/build_theme.py preview/site theme-source <out>   # header and hero backgrounds (the footers in theme-source/parts are hand-written)
 python3 -I tools/make_content_update.py <out> theme-source <version> <page paths...>   # pages a theme update adds to an existing site
 ```
 
@@ -37,6 +37,7 @@ version applies its own one-time fixes and shows a green notice:
 | 1.0.1 | Repairs picture addresses from the first import |
 | 1.0.2 | Changes "Organisations" to "Organizations" in all page text |
 | 1.1.0 | Client changes, December 2026 (below): adds 24 pages and updates 6 (Home, About and Trippel L, in both languages) |
+| 1.1.1 | New footer listing every page, grouped like the main menu (English and Norwegian). No page changes |
 
 ## Client changes, December 2026 (theme 1.1.0)
 

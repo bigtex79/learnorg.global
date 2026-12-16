@@ -247,16 +247,23 @@ p { margin: 0 0 1em; }
 .cta-band p { margin: 0; color: #dfe3ea; }
 
 /* Footer */
-.site-footer { background: var(--ink-deep); color: #aaafb8; padding: 90px 0 0; font-size: .95rem; }
-.site-footer .cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 40px; }
-.site-footer h4 { color: #fff; font-size: 1.2rem; font-weight: 600; margin-bottom: 1.3em; padding-bottom: 12px; position: relative; }
-.site-footer h4::after { content: ""; position: absolute; left: 0; bottom: 0; width: 40px; height: 2px; background: var(--teal); }
+/* Footer: full site map in section blocks (option D, Dec 2026) */
+.site-footer { background: #161b23; color: #cfd5de; padding: 64px 0 0; font-size: .95rem; }
+.site-footer a { color: #cfd5de; text-decoration: none; transition: color .2s; }
+.site-footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
-.site-footer li { margin-bottom: .55em; }
-.site-footer a { color: #aaafb8; text-decoration: none; transition: color .2s; }
-.site-footer a:hover { color: var(--teal); }
-.site-footer .footer-logo { width: 150px; margin-bottom: 18px; border-radius: 8px; }
-.site-footer .bottom { border-top: 1px solid rgba(255,255,255,.08); margin-top: 56px; padding: 22px 0; font-size: .85rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.site-footer li { margin-bottom: .5em; line-height: 1.45; }
+.footer-lead { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 18px 40px; align-items: center; margin-bottom: 30px; }
+.footer-lead p { margin: 0; color: #aab2be; max-width: 52ch; }
+.footer-contact { display: flex; flex-direction: column; gap: 4px; text-align: right; font-weight: 600; }
+.site-footer .footer-contact a { color: #fff; }
+.footer-map { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.fcard { background: #212833; border-radius: var(--radius) 0 var(--radius) 0; border-top: 3px solid var(--teal); padding: 22px 22px 14px; }
+.fcard:nth-child(2n) { border-top-color: var(--accent); }
+.fcard h4 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0 0 14px; font: 700 1.15rem/1.2 var(--serif); }
+.site-footer .fcard h4 a { color: #fff; }
+.fcard h4 small { font: 500 .75rem var(--sans); color: #8d97a6; white-space: nowrap; }
+.site-footer .bottom { border-top: 1px solid #2c3441; color: #8d97a6; margin-top: 40px; padding: 22px 0; font-size: .85rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
 
 /* Utility */
 .prose p { color: var(--muted); }
@@ -270,7 +277,9 @@ p { margin: 0 0 1em; }
 @media (max-width: 1000px) {
   .grid.cols-4 { grid-template-columns: repeat(2, 1fr); }
   .grid.cols-3 { grid-template-columns: repeat(2, 1fr); }
-  .site-footer .cols { grid-template-columns: 1fr 1fr; }
+  .footer-map { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-lead { grid-template-columns: minmax(0, 1fr); }
+  .footer-contact { text-align: left; }
 }
 /* Menu collapses earlier so the longer Norwegian labels never wrap */
 @media (max-width: 1240px) {
@@ -303,7 +312,7 @@ p { margin: 0 0 1em; }
   .person img { width: 160px; }
   .book img { width: 160px; }
   .contact-grid { grid-template-columns: 1fr; }
-  .site-footer .cols { grid-template-columns: 1fr; }
+  .footer-map { grid-template-columns: minmax(0, 1fr); }
   .cta-band { padding: 36px 24px; }
   .topbar .container, .topbar .group { justify-content: center; }
   .topbar .hide-sm { display: none; }
@@ -793,7 +802,7 @@ figure.vmcl figcaption { text-align: center; font-size: .9rem; color: var(--mute
 /* Quote posters (Ackoff, Deming) on the Obeya book pages: smaller, centred */
 .chap img[src*="64d648925c17"], .chap img[src*="0c4bfa5cad8a"] { display: block; max-width: 420px; width: 100%; margin: 8px auto; border-radius: 12px 0 12px 0; box-shadow: var(--shadow); }
 /* Footer logo: mark as image, name as real text (spelled Organizations) */
-.footer-brand { margin-bottom: 18px; }
+.footer-brand { margin: 0; }
 .site-footer .footer-brand .footer-logo { width: 150px; margin-bottom: 10px; display: block; }
 .footer-brand span { display: block; font: 600 .82rem/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: #e6eef0; }
 /* Redrawn diagrams on the book pages */

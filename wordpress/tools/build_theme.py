@@ -80,8 +80,8 @@ def us(t):
 os.makedirs(os.path.join(THEME, "parts"), exist_ok=True)
 open(os.path.join(THEME, "parts/header.html"), "w").write(us(header("index.html", "en")))
 open(os.path.join(THEME, "parts/header-no.html"), "w").write(us(header("no/index.html", "no")))
-open(os.path.join(THEME, "parts/footer.html"), "w").write(us(footer("index.html")))
-open(os.path.join(THEME, "parts/footer-no.html"), "w").write(us(footer("no/index.html")))
+# The footers (full site map in section blocks, theme 1.1.1) are written by hand in theme-source/parts,
+# so they are no longer copied from the preview's footer.
 
 bg = json.load(open(os.path.join(CONTENT, "bg-classes.json")))
 css = "/* Hero background pictures (the class is set on the section in the page) */\n"
