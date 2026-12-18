@@ -1329,3 +1329,7 @@ a:hover > .book-3d img, .book-3d:hover img { transform: rotateY(-4deg) translate
   .footer-contact { text-align: left; }
 }
 @media (max-width: 760px) { .footer-map { grid-template-columns: minmax(0, 1fr); } }
+
+/* Home: Meet ILO shows the About "who we are" ways instead of the two bio cards (Dec 2026) */
+.meet-split .about-side.meet-ways { padding-top: 0; }
+.meet-split .about-side.meet-ways > p { margin-bottom: 20px; }

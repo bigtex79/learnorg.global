@@ -38,6 +38,7 @@ version applies its own one-time fixes and shows a green notice:
 | 1.0.2 | Changes "Organisations" to "Organizations" in all page text |
 | 1.1.0 | Client changes, December 2026 (below): adds 24 pages and updates 6 (Home, About and Trippel L, in both languages) |
 | 1.1.1 | New footer listing every page, grouped like the main menu (English and Norwegian). No page changes |
+| 1.1.2 | Home (English and Norwegian): the two bio cards in "Meet ILO" are replaced by the About page's "Their focus is…" text and its three links (Mentorship, On-site training, E-learning) |
 
 ## Client changes, December 2026 (theme 1.1.0)
 

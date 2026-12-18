@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ILO_VERSION', '1.1.1' );
+define( 'ILO_VERSION', '1.1.2' );
 
 /* ---------- Setup ---------- */
 add_action( 'after_setup_theme', function () {

@@ -1311,3 +1311,7 @@ a:hover > .book-3d img, .book-3d:hover img { transform: rotateY(-4deg) translate
 .ob-tile-body > .btn { align-self: flex-start; }
 @media (max-width: 860px) { .ob-pair { grid-template-columns: 1fr; } }
 .ob-tile-body .eyebrow { align-self: flex-start; } .ob-tile .ob-video-card img { object-position: center; }
+
+/* Home: Meet ILO shows the About "who we are" ways instead of the two bio cards (Dec 2026) */
+.meet-split .about-side.meet-ways { padding-top: 0; }
+.meet-split .about-side.meet-ways > p { margin-bottom: 20px; }
