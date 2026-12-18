@@ -1315,3 +1315,8 @@ a:hover > .book-3d img, .book-3d:hover img { transform: rotateY(-4deg) translate
 /* Home: Meet ILO shows the About "who we are" ways instead of the two bio cards (Dec 2026) */
 .meet-split .about-side.meet-ways { padding-top: 0; }
 .meet-split .about-side.meet-ways > p { margin-bottom: 20px; }
+
+/* "Norwegian original" link beside an English download */
+.pdf-list span a { font-weight: 500; color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
+.pdf-list span a::before, .pdf-list span a::after { content: none; }
+#library .pdf-list span a { position: relative; z-index: 1; grid-column: auto; font-size: inherit; line-height: inherit; color: var(--teal); font-weight: 500; align-self: auto; }
