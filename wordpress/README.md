@@ -41,6 +41,7 @@ version applies its own one-time fixes and shows a green notice:
 | 1.1.2 | Home (English and Norwegian): the two bio cards in "Meet ILO" are replaced by the About page's "Their focus is…" text and its three links (Mentorship, On-site training, E-learning) |
 | 1.1.3 | Books & Resources and Systems Thinking with Obeya (English): the 19 Norwegian-only downloads now link to English translations, each with a "Norwegian original" link beside it |
 | 1.1.4 | Books & Resources and Systems Thinking with Obeya (English): the "Norwegian original" links are removed, so the English site offers only the English downloads |
+| 1.1.5 | Home (English and Norwegian): "Their focus is…" now reads "Our focus is…" ("De hjelper…" becomes "Vi hjelper…") |
 
 ## Client changes, December 2026 (theme 1.1.0)
 
